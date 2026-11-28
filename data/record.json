@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-11-28T21:38:29Z",
+    "updatedAt":  "2026-11-28T22:37:58Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -786,19 +786,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on KENN -3.5. Recent form (last 5): projects KENN by +10.2. Season form: projects KENN by +8.6 after WKU\u0027s home edge. Market: opened KENN -1.5, now -3.5.",
                         "loggedAfterStart":  false,
                         "hash":  "3391e09311c0caa5c306c91411a8ebb3c20aea96244794d4fd7ffd9f5a16338d",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "KENN",
+                                      "as":  35,
+                                      "home":  "WKU",
+                                      "hs":  31
+                                  },
+                        "actual":  4,
+                        "diff":  0.5,
+                        "units":  0.93,
                         "close":  {
                                       "spread":  3.5,
                                       "total":  54.5,
                                       "details":  "KENN -3.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-11-28T22:37:56Z"
                     },
                     {
                         "id":  "E0020",
@@ -822,19 +827,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on LIB -18.5. Recent form (last 5): projects LIB by +24.6. Season form: projects LIB by +21.9 after MOST\u0027s home edge. Market: opened LIB -14.5, now -18.5.",
                         "loggedAfterStart":  false,
                         "hash":  "fc82b02b1948e2b8d6e9b477e3e2782743ea3aae24295cff9593d771cbc73706",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "LIB",
+                                      "as":  52,
+                                      "home":  "MOST",
+                                      "hs":  29
+                                  },
+                        "actual":  23,
+                        "diff":  4.5,
+                        "units":  0.95,
                         "close":  {
                                       "spread":  18.5,
                                       "total":  53.5,
                                       "details":  "LIB -18.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-11-28T22:37:57Z"
                     },
                     {
                         "id":  "E0021",
@@ -899,19 +909,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 40.5. Recent form: 7 of the teams\u0027 last 10 games went over 40.5. Season form: scoring averages project 43.4. Market: opened 39.5, now 40.5.",
                         "loggedAfterStart":  false,
                         "hash":  "4de35ac7f28aeb3a7727e96bf2231e568a7a5f90324e35e1c052fa7043aff849",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "SHSU",
+                                      "as":  16,
+                                      "home":  "FIU",
+                                      "hs":  28
+                                  },
+                        "actual":  44,
+                        "diff":  3.5,
+                        "units":  0.83,
                         "close":  {
                                       "spread":  -11.5,
                                       "total":  41.5,
                                       "details":  "FIU -11.5"
                                   },
-                        "clv":  null,
+                        "clv":  1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-11-28T22:37:57Z"
                     },
                     {
                         "id":  "E0023",
