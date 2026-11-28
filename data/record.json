@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-11-28T15:40:03Z",
+    "updatedAt":  "2026-11-28T16:41:45Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -932,7 +932,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -5.5,
-                                      "total":  48.5,
+                                      "total":  47.5,
                                       "details":  "NU -5.5"
                                   },
                         "clv":  null,
@@ -1081,7 +1081,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  13.5,
-                                      "total":  43.5,
+                                      "total":  42.5,
                                       "details":  "TENN -13.5"
                                   },
                         "clv":  null,
@@ -1189,7 +1189,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  16.5,
-                                      "total":  53.5,
+                                      "total":  52.5,
                                       "details":  "NAVY -16.5"
                                   },
                         "clv":  null,
@@ -1296,9 +1296,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -6.0,
+                                      "spread":  -5.5,
                                       "total":  65.5,
-                                      "details":  "OKST -6"
+                                      "details":  "OKST -5.5"
                                   },
                         "clv":  null,
                         "note":  null,
