@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-11-28T20:41:07Z",
+    "updatedAt":  "2026-11-28T21:38:29Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -858,19 +858,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on FAU +1.5. Recent form (last 5): projects FAU by +4.2. Season form: projects FAU by +1.5 after ECU\u0027s home edge. Market: opened FAU +2.5, now +1.5.",
                         "loggedAfterStart":  false,
                         "hash":  "cca2b9496123175d718aef0a0f3ec34d73f1e7269df9d6a255bd1a5e16db7141",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "FAU",
+                                      "as":  42,
+                                      "home":  "ECU",
+                                      "hs":  16
+                                  },
+                        "actual":  26,
+                        "diff":  27.5,
+                        "units":  0.89,
                         "close":  {
                                       "spread":  -2.5,
                                       "total":  58.5,
                                       "details":  "ECU -2.5"
                                   },
-                        "clv":  null,
+                        "clv":  -1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-11-28T21:38:28Z"
                     },
                     {
                         "id":  "E0022",
@@ -1091,7 +1096,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  13.5,
-                                      "total":  42.5,
+                                      "total":  43.5,
                                       "details":  "TENN -13.5"
                                   },
                         "clv":  null,
@@ -1269,19 +1274,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on FOR -3.5. Recent form (last 5): projects FOR by +24.2. Season form: projects FOR by +6.6 after HARV\u0027s home edge. Market: opened FOR -2.5, now -3.5.",
                         "loggedAfterStart":  false,
                         "hash":  "e838f0a3f61f7039d85b721b57d43f34c632ce0abce31aec3ec90103de2bcc93",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "FOR",
+                                      "as":  63,
+                                      "home":  "HARV",
+                                      "hs":  60
+                                  },
+                        "actual":  3,
+                        "diff":  -0.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  1.5,
                                       "total":  140.5,
                                       "details":  "FOR -1.5"
                                   },
-                        "clv":  null,
+                        "clv":  -2.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-11-28T21:38:29Z"
                     },
                     {
                         "id":  "E0033",
@@ -1311,9 +1321,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -5.5,
+                                      "spread":  -6.0,
                                       "total":  65.5,
-                                      "details":  "OKST -5.5"
+                                      "details":  "OKST -6"
                                   },
                         "clv":  null,
                         "note":  null,
