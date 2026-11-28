@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-11-28T19:46:06Z",
+    "updatedAt":  "2026-11-28T20:41:07Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -745,19 +745,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on LOU -3. Recent form (last 5): projects LOU by +24.2. Season form: projects LOU by +11.3 after UK\u0027s home edge. Market: opened LOU +1.5, now -3.",
                         "loggedAfterStart":  false,
                         "hash":  "3c7249d622a8ff272490a3e1ba8b2b71f9bc10d3354dea3c8f66118c290a9b4f",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "LOU",
+                                      "as":  21,
+                                      "home":  "UK",
+                                      "hs":  24
+                                  },
+                        "actual":  -3,
+                        "diff":  -6,
+                        "units":  -1,
                         "close":  {
                                       "spread":  3.0,
                                       "total":  53.5,
                                       "details":  "LOU -3"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-11-28T20:41:04Z"
                     },
                     {
                         "id":  "E0019",
@@ -925,19 +930,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Under 50.5. Recent form: 7 of the teams\u0027 last 10 games went under 50.5. Season form: scoring averages project 49.4. Market: opened 52.5, now 50.5.",
                         "loggedAfterStart":  false,
                         "hash":  "2f573e7db1e65ba7bebf8cc5121f59d7da8fe1bd360400243ef2dcbfa6d2a444",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "ILL",
+                                      "as":  17,
+                                      "home":  "NU",
+                                      "hs":  31
+                                  },
+                        "actual":  48,
+                        "diff":  2.5,
+                        "units":  0.89,
                         "close":  {
                                       "spread":  -5.5,
                                       "total":  47.5,
                                       "details":  "NU -5.5"
                                   },
-                        "clv":  null,
+                        "clv":  3.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-11-28T20:41:05Z"
                     },
                     {
                         "id":  "E0024",
@@ -1182,19 +1192,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 54.5. Recent form: 7 of the teams\u0027 last 10 games went over 54.5. Season form: scoring averages project 58.2. Market: opened 53.5, now 54.5.",
                         "loggedAfterStart":  false,
                         "hash":  "086e703ab896ed1d2fbe43364504243672fc1945660cd5272f5b5891724b6064",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "NAVY",
+                                      "as":  28,
+                                      "home":  "CLT",
+                                      "hs":  26
+                                  },
+                        "actual":  54,
+                        "diff":  -0.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  16.5,
                                       "total":  52.5,
                                       "details":  "NAVY -16.5"
                                   },
-                        "clv":  null,
+                        "clv":  -2.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-11-28T20:41:06Z"
                     },
                     {
                         "id":  "E0031",
