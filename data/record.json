@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-11-29T21:40:58Z",
+    "updatedAt":  "2026-11-29T22:40:36Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -1637,19 +1637,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on LONG -15.5. Recent form (last 5): projects LONG by +18.6. Season form: projects LONG by +24.2 after LONG\u0027s home edge. Market: opened LONG -14.5, now -15.5.",
                         "loggedAfterStart":  false,
                         "hash":  "69690e37f6d3fd54a6b63e1eb4a3b8f7c5bc1489ccb02d5d8e3dd5e202b4cc41",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "UMES",
+                                      "as":  68,
+                                      "home":  "LONG",
+                                      "hs":  86
+                                  },
+                        "actual":  18,
+                        "diff":  2.5,
+                        "units":  0.94,
                         "close":  {
                                       "spread":  -13.5,
                                       "total":  139.5,
                                       "details":  "LONG -13.5"
                                   },
-                        "clv":  null,
+                        "clv":  -2.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-11-29T22:40:35Z"
                     },
                     {
                         "id":  "E0041",
@@ -1761,9 +1766,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -11.5,
-                                      "total":  229.5,
-                                      "details":  "POR -11.5"
+                                      "spread":  -12.5,
+                                      "total":  228.5,
+                                      "details":  "POR -12.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -1798,7 +1803,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -5.5,
-                                      "total":  218.5,
+                                      "total":  217.5,
                                       "details":  "NY -5.5"
                                   },
                         "clv":  null,
@@ -1834,7 +1839,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  9.5,
-                                      "total":  219.5,
+                                      "total":  220.5,
                                       "details":  "MIN -9.5"
                                   },
                         "clv":  null,
@@ -1905,9 +1910,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -20.5,
-                                      "total":  150.5,
-                                      "details":  "WICH -20.5"
+                                      "spread":  -19.5,
+                                      "total":  149.5,
+                                      "details":  "WICH -19.5"
                                   },
                         "clv":  null,
                         "note":  null,
