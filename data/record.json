@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-11-29T05:53:02Z",
+    "updatedAt":  "2026-11-29T06:57:30Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -1278,19 +1278,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 58.5. Recent form: 7 of the teams\u0027 last 10 games went over 58.5. Season form: scoring averages project 59.8. Market: opened 56.5, now 58.5.",
                         "loggedAfterStart":  false,
                         "hash":  "937335d4666d9ad87361a058629338b8300ff119220af9c3862c3ef49452254b",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "ORST",
+                                      "as":  38,
+                                      "home":  "FRES",
+                                      "hs":  10
+                                  },
+                        "actual":  48,
+                        "diff":  -10.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -1.5,
                                       "total":  59.5,
                                       "details":  "FRES -1.5"
                                   },
-                        "clv":  null,
+                        "clv":  1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-11-29T06:57:29Z"
                     },
                     {
                         "id":  "E0032",
@@ -1655,7 +1660,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -6.5,
-                                      "total":  143.5,
+                                      "total":  144.5,
                                       "details":  "LAF -6.5"
                                   },
                         "clv":  null,
@@ -1727,7 +1732,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -10.5,
-                                      "total":  228.5,
+                                      "total":  229.5,
                                       "details":  "POR -10.5"
                                   },
                         "clv":  null,
