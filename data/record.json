@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-01T18:53:38Z",
+    "updatedAt":  "2026-12-01T20:59:01Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -2213,7 +2213,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -5.5,
-                                      "total":  149.5,
+                                      "total":  150.5,
                                       "details":  "TENN -5.5"
                                   },
                         "clv":  null,
@@ -2249,7 +2249,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -8.5,
-                                      "total":  148.5,
+                                      "total":  149.5,
                                       "details":  "UGA -8.5"
                                   },
                         "clv":  null,
@@ -2392,9 +2392,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -3.5,
+                                      "spread":  -4.5,
                                       "total":  235.5,
-                                      "details":  "MIA -3.5"
+                                      "details":  "MIA -4.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -2428,9 +2428,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -9.5,
+                                      "spread":  -8.5,
                                       "total":  144.5,
-                                      "details":  "FOR -9.5"
+                                      "details":  "FOR -8.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -2500,9 +2500,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -18.5,
+                                      "spread":  -17.5,
                                       "total":  152.5,
-                                      "details":  "PSU -18.5"
+                                      "details":  "PSU -17.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -2608,9 +2608,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -3.5,
+                                      "spread":  -4.5,
                                       "total":  225.5,
-                                      "details":  "PHI -3.5"
+                                      "details":  "PHI -4.5"
                                   },
                         "clv":  null,
                         "note":  null,
