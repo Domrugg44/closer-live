@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-02T15:42:43Z",
+    "updatedAt":  "2026-12-02T17:48:39Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -2755,9 +2755,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  17.5,
-                                      "total":  139.5,
-                                      "details":  "ILST -17.5"
+                                      "spread":  18.5,
+                                      "total":  140.5,
+                                      "details":  "ILST -18.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -2828,7 +2828,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -5.5,
-                                      "total":  138.5,
+                                      "total":  137.5,
                                       "details":  "INST -5.5"
                                   },
                         "clv":  null,
@@ -2899,9 +2899,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  4.5,
+                                      "spread":  3.5,
                                       "total":  145.5,
-                                      "details":  "UTM -4.5"
+                                      "details":  "UTM -3.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -3008,7 +3008,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -5.5,
-                                      "total":  139.5,
+                                      "total":  138.5,
                                       "details":  "DEL -5.5"
                                   },
                         "clv":  null,
@@ -3044,7 +3044,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -12.5,
-                                      "total":  205.5,
+                                      "total":  204.5,
                                       "details":  "BOS -12.5"
                                   },
                         "clv":  null,
@@ -3224,7 +3224,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -18.5,
-                                      "total":  143.5,
+                                      "total":  144.5,
                                       "details":  "MD -18.5"
                                   },
                         "clv":  null,
