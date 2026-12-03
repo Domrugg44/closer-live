@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-03T17:31:04Z",
+    "updatedAt":  "2026-12-03T19:46:12Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -3370,9 +3370,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -5.5,
-                                      "total":  157.5,
-                                      "details":  "UTU -5.5"
+                                      "spread":  -6.5,
+                                      "total":  158.5,
+                                      "details":  "UTU -6.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -3478,9 +3478,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  3.5,
-                                      "total":  236.5,
-                                      "details":  "CLE -3.5"
+                                      "spread":  4.5,
+                                      "total":  237.5,
+                                      "details":  "CLE -4.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -3514,9 +3514,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  2.5,
+                                      "spread":  1.5,
                                       "total":  226.5,
-                                      "details":  "PHI -2.5"
+                                      "details":  "PHI -1.5"
                                   },
                         "clv":  null,
                         "note":  null,
