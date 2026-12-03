@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-02T23:49:15Z",
+    "updatedAt":  "2026-12-03T02:02:52Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -2713,19 +2713,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on NKU +5.5. Recent form (last 5): projects NKU by +13.6. Season form: projects NKU by +12.3 after OAK\u0027s home edge. Market: opened NKU +6.5, now +5.5.",
                         "loggedAfterStart":  false,
                         "hash":  "c977e621aae5cdb292794ef610bdf4453dc5d0c47b240dfcdade3e3606c01d75",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "NKU",
+                                      "as":  84,
+                                      "home":  "OAK",
+                                      "hs":  75
+                                  },
+                        "actual":  9,
+                        "diff":  14.5,
+                        "units":  0.95,
                         "close":  {
                                       "spread":  -6.5,
                                       "total":  149.5,
                                       "details":  "OAK -6.5"
                                   },
-                        "clv":  null,
+                        "clv":  -1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-03T02:02:49Z"
                     },
                     {
                         "id":  "E0067",
@@ -2791,9 +2796,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -13.5,
-                                      "total":  160.5,
-                                      "details":  "MSST -13.5"
+                                      "spread":  -14.5,
+                                      "total":  158.5,
+                                      "details":  "MSST -14.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -2821,19 +2826,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on INST -4.5. Recent form (last 5): projects INST by +23.8. Season form: projects INST by +11.8 after INST\u0027s home edge. Market: opened INST -3.5, now -4.5.",
                         "loggedAfterStart":  false,
                         "hash":  "1bc8e0c2aca84c6084d989a4a66b736d1af9d3ac662a9fb1ab8f49520f2b2d79",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "SIUE",
+                                      "as":  55,
+                                      "home":  "INST",
+                                      "hs":  69
+                                  },
+                        "actual":  14,
+                        "diff":  9.5,
+                        "units":  0.93,
                         "close":  {
                                       "spread":  -4.5,
                                       "total":  137.5,
                                       "details":  "INST -4.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-03T02:02:50Z"
                     },
                     {
                         "id":  "E0070",
@@ -2898,19 +2908,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 149.5. Recent form: 8 of the teams\u0027 last 10 games went over 149.5. Season form: scoring averages project 161.1. Market: opened 148.5, now 149.5.",
                         "loggedAfterStart":  false,
                         "hash":  "9cc9f85fa4d8ad2530aa486c271c843658883b6196c125fe1d971ccc2c37dac4",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "UTM",
+                                      "as":  72,
+                                      "home":  "EKU",
+                                      "hs":  67
+                                  },
+                        "actual":  139,
+                        "diff":  -10.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  3.5,
                                       "total":  147.5,
                                       "details":  "UTM -3.5"
                                   },
-                        "clv":  null,
+                        "clv":  -2.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-03T02:02:50Z"
                     },
                     {
                         "id":  "E0072",
@@ -3006,19 +3021,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 138.5. Recent form: 7 of the teams\u0027 last 10 games went over 138.5. Season form: scoring averages project 147.7. Market: opened 137.5, now 138.5.",
                         "loggedAfterStart":  false,
                         "hash":  "e70d0c916382b74aa3372c3065321bafd7fff9336e761c8477c3de30f2f08f38",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "BUCK",
+                                      "as":  54,
+                                      "home":  "DEL",
+                                      "hs":  79
+                                  },
+                        "actual":  133,
+                        "diff":  -5.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -6.5,
                                       "total":  139.5,
                                       "details":  "DEL -6.5"
                                   },
-                        "clv":  null,
+                        "clv":  1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-03T02:02:50Z"
                     },
                     {
                         "id":  "E0075",
@@ -3078,19 +3098,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 156.5. Recent form: 6 of the teams\u0027 last 10 games went over 156.5. Season form: scoring averages project 161.4. Market: opened 155.5, now 156.5.",
                         "loggedAfterStart":  false,
                         "hash":  "c8343f15fd648dffeae46f6209ac625367af8a1fe53241aeac48660a80dafa67",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "CCU",
+                                      "as":  62,
+                                      "home":  "QUC",
+                                      "hs":  86
+                                  },
+                        "actual":  148,
+                        "diff":  -8.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -4.5,
                                       "total":  157.5,
                                       "details":  "QUC -4.5"
                                   },
-                        "clv":  null,
+                        "clv":  1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-03T02:02:51Z"
                     },
                     {
                         "id":  "E0077",
@@ -3150,19 +3175,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on COR -2.5. Recent form (last 5): projects COR by +19. Season form: projects COR by +16.8 after LIU\u0027s home edge. Market: opened COR -1.5, now -2.5.",
                         "loggedAfterStart":  false,
                         "hash":  "8946b4d5c7f5a0fcaf68de45f83c43e83e5af14866636058d9850ce10b9af802",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "COR",
+                                      "as":  92,
+                                      "home":  "LIU",
+                                      "hs":  81
+                                  },
+                        "actual":  11,
+                        "diff":  8.5,
+                        "units":  0.96,
                         "close":  {
                                       "spread":  -1.5,
                                       "total":  160.5,
                                       "details":  "LIU -1.5"
                                   },
-                        "clv":  null,
+                        "clv":  -4.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-03T02:02:51Z"
                     },
                     {
                         "id":  "E0079",
@@ -3186,19 +3216,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on UML +19.5. Recent form (last 5): projects UML by -4.6. Season form: projects UML by -3.7 after GTWN\u0027s home edge. Market: opened UML +20.5, now +19.5.",
                         "loggedAfterStart":  false,
                         "hash":  "aa38b9901f49b8e14ea8f450c69893c65e91005751429ae0df8d5bf112d519c1",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "UML",
+                                      "as":  82,
+                                      "home":  "GTWN",
+                                      "hs":  93
+                                  },
+                        "actual":  -11,
+                        "diff":  8.5,
+                        "units":  0.87,
                         "close":  {
                                       "spread":  -18.5,
                                       "total":  148.5,
                                       "details":  "GTWN -18.5"
                                   },
-                        "clv":  null,
+                        "clv":  1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-03T02:02:52Z"
                     },
                     {
                         "id":  "E0080",
