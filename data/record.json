@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-04T04:29:16Z",
+    "updatedAt":  "2026-12-04T05:04:21Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -3369,19 +3369,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on UTU -5.5. Recent form (last 5): projects UTU by +12. Season form: projects UTU by +16.6 after UTU\u0027s home edge. Market: opened UTU -4.5, now -5.5.",
                         "loggedAfterStart":  false,
                         "hash":  "69fc879b5e07376ac2d4a405c6565407c3dee3eb5204474bbb44e08b84c42c1c",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "WEB",
+                                      "as":  77,
+                                      "home":  "UTU",
+                                      "hs":  82
+                                  },
+                        "actual":  5,
+                        "diff":  -0.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -6.5,
                                       "total":  158.5,
                                       "details":  "UTU -6.5"
                                   },
-                        "clv":  null,
+                        "clv":  1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-04T05:04:20Z"
                     },
                     {
                         "id":  "E0083",
@@ -3605,19 +3610,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Under 43.5. Recent form: 6 of the teams\u0027 last 10 games went under 43.5. Season form: scoring averages project 42.3. Market: opened 47.5, now 43.5.",
                         "loggedAfterStart":  false,
                         "hash":  "1b5396d0699ff5f36a1cf9a974b3bc34de55479d07c1d4ea8bc97ce8c3050dbb",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "KC",
+                                      "as":  17,
+                                      "home":  "LAR",
+                                      "hs":  10
+                                  },
+                        "actual":  27,
+                        "diff":  16.5,
+                        "units":  0.85,
                         "close":  {
                                       "spread":  1.5,
                                       "total":  43.5,
                                       "details":  "KC -1.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-04T05:04:21Z"
                     },
                     {
                         "id":  "E0089",
@@ -3648,7 +3658,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -2.5,
-                                      "total":  138.5,
+                                      "total":  137.5,
                                       "details":  "BRY -2.5"
                                   },
                         "clv":  null,
@@ -3682,7 +3692,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -8.5,
+                                      "total":  130.5,
+                                      "details":  "UNT -8.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
