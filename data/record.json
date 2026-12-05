@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-05T20:21:54Z",
+    "updatedAt":  "2026-12-05T21:16:30Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -3851,19 +3851,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 140.5. Recent form: 7 of the teams\u0027 last 10 games went over 140.5. Season form: scoring averages project 147.2. Market: opened 139.5, now 140.5.",
                         "loggedAfterStart":  false,
                         "hash":  "82353ef042d2141b5437f6b78ecc04bdfae5b9f05728fdb6b776682f9f17fe73",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "RICH",
+                                      "as":  59,
+                                      "home":  "ODU",
+                                      "hs":  66
+                                  },
+                        "actual":  125,
+                        "diff":  -15.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  1.5,
                                       "total":  137.5,
                                       "details":  "RICH -1.5"
                                   },
-                        "clv":  null,
+                        "clv":  -3.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-05T21:16:27Z"
                     },
                     {
                         "id":  "E0095",
@@ -4103,19 +4108,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on GAST -6.5. Recent form (last 5): projects GAST by +12.4. Season form: projects GAST by +13.8 after ULM\u0027s home edge. Market: opened GAST -5.5, now -6.5.",
                         "loggedAfterStart":  false,
                         "hash":  "709a83e4ab640c4fabfe5c2ea07afaba6cf2970f49a2a0d2e55a05e362302886",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "GAST",
+                                      "as":  80,
+                                      "home":  "ULM",
+                                      "hs":  75
+                                  },
+                        "actual":  5,
+                        "diff":  -1.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  6.5,
                                       "total":  153.5,
                                       "details":  "GAST -6.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-05T21:16:28Z"
                     },
                     {
                         "id":  "E0102",
@@ -4247,19 +4257,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 133.5. Recent form: 7 of the teams\u0027 last 10 games went over 133.5. Season form: scoring averages project 140.4. Market: opened 132.5, now 133.5.",
                         "loggedAfterStart":  false,
                         "hash":  "ed22b84efd6b90e927583d9f277e5c7cc5b9090ff51d330be6f4fe5f9d13fea8",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "NCAT",
+                                      "as":  72,
+                                      "home":  "UMES",
+                                      "hs":  41
+                                  },
+                        "actual":  113,
+                        "diff":  -20.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  5.5,
                                       "total":  132.5,
                                       "details":  "NCAT -5.5"
                                   },
-                        "clv":  null,
+                        "clv":  -1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-05T21:16:29Z"
                     },
                     {
                         "id":  "E0106",
@@ -4283,19 +4298,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 142.5. Recent form: 8 of the teams\u0027 last 10 games went over 142.5. Season form: scoring averages project 147.6. Market: opened 140.5, now 142.5.",
                         "loggedAfterStart":  false,
                         "hash":  "2884a347905286015fdd7faf3b2506d8e2716461f1bfeb2fcf88d3e35e503f1f",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "UPST",
+                                      "as":  56,
+                                      "home":  "NCCU",
+                                      "hs":  53
+                                  },
+                        "actual":  109,
+                        "diff":  -33.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -1.5,
                                       "total":  141.5,
                                       "details":  "NCCU -1.5"
                                   },
-                        "clv":  null,
+                        "clv":  -1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-05T21:16:29Z"
                     },
                     {
                         "id":  "E0107",
