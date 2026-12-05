@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-05T22:14:53Z",
+    "updatedAt":  "2026-12-05T23:11:35Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -3745,7 +3745,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -4.5,
-                                      "total":  58.5,
+                                      "total":  57.5,
                                       "details":  "UTSA -4.5"
                                   },
                         "clv":  null,
@@ -3938,19 +3938,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on UNCO +1.5. Recent form (last 5): projects UNCO by +19.4. Season form: projects UNCO by +15.7 after UNCO\u0027s home edge. Market: opened UNCO +2.5, now +1.5.",
                         "loggedAfterStart":  false,
                         "hash":  "4a7e6735e6799cddc92a2eed6d9f8d79b9677d565ecc4db2b4f579189e798d89",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "EWU",
+                                      "as":  73,
+                                      "home":  "UNCO",
+                                      "hs":  82
+                                  },
+                        "actual":  9,
+                        "diff":  10.5,
+                        "units":  0.99,
                         "close":  {
                                       "spread":  1.5,
                                       "total":  154.5,
                                       "details":  "EWU -1.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-05T23:11:33Z"
                     },
                     {
                         "id":  "E0097",
