@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-05T02:57:32Z",
+    "updatedAt":  "2026-12-05T03:58:21Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -3774,19 +3774,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 50.5. Recent form: 7 of the teams\u0027 last 10 games went over 50.5. Season form: scoring averages project 51.6. Market: opened 49.5, now 50.5.",
                         "loggedAfterStart":  false,
                         "hash":  "8aa6f5af61cf8d91fb86983c624462713ed16c3db3fa23f19ca0b543b1174436",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "LT",
+                                      "as":  17,
+                                      "home":  "GASO",
+                                      "hs":  41
+                                  },
+                        "actual":  58,
+                        "diff":  7.5,
+                        "units":  0.87,
                         "close":  {
                                       "spread":  -3.5,
                                       "total":  50.5,
                                       "details":  "GASO -3.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-05T03:58:20Z"
                     },
                     {
                         "id":  "E0093",
@@ -3817,7 +3822,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -5.5,
-                                      "total":  145.5,
+                                      "total":  143.5,
                                       "details":  "USA -5.5"
                                   },
                         "clv":  null,
@@ -3888,9 +3893,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  13.5,
+                                      "spread":  14.5,
                                       "total":  137.5,
-                                      "details":  "ILST -13.5"
+                                      "details":  "ILST -14.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -4213,7 +4218,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  2.5,
-                                      "total":  144.5,
+                                      "total":  145.5,
                                       "details":  "SEA -2.5"
                                   },
                         "clv":  null,
@@ -4249,7 +4254,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  5.5,
-                                      "total":  132.5,
+                                      "total":  133.5,
                                       "details":  "NCAT -5.5"
                                   },
                         "clv":  null,
