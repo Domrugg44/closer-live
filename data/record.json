@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-06T19:48:33Z",
+    "updatedAt":  "2026-12-06T20:42:34Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -4766,7 +4766,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -2.5,
-                                      "total":  133.5,
+                                      "total":  134.5,
                                       "details":  "JXST -2.5"
                                   },
                         "clv":  null,
@@ -4831,19 +4831,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 129.5. Recent form: 6 of the teams\u0027 last 10 games went over 129.5. Season form: scoring averages project 132.6. Market: opened 128.5, now 129.5.",
                         "loggedAfterStart":  false,
                         "hash":  "b1677509135f97ad480c3f10c9723afa705fa1ba3319178a66431cd57971bd6f",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "FAIR",
+                                      "as":  60,
+                                      "home":  "MRMK",
+                                      "hs":  67
+                                  },
+                        "actual":  127,
+                        "diff":  -2.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -6.5,
                                       "total":  129.5,
                                       "details":  "MRMK -6.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-06T20:42:34Z"
                     },
                     {
                         "id":  "E0120",
