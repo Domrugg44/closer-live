@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-06T18:42:12Z",
+    "updatedAt":  "2026-12-06T19:48:33Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -4545,7 +4545,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -9.5,
-                                      "total":  221.5,
+                                      "total":  219.5,
                                       "details":  "HOU -9.5"
                                   },
                         "clv":  null,
@@ -4581,7 +4581,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -10.5,
-                                      "total":  217.5,
+                                      "total":  216.5,
                                       "details":  "NY -10.5"
                                   },
                         "clv":  null,
@@ -4646,19 +4646,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 138.5. Recent form: 10 of the teams\u0027 last 10 games went over 138.5. Season form: scoring averages project 150.1. Market: opened 137.5, now 138.5.",
                         "loggedAfterStart":  false,
                         "hash":  "332eafc51a1c695597ee6a71171a9a16058a195b03a6e37e149582b9f075a32c",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "UTM",
+                                      "as":  57,
+                                      "home":  "SC",
+                                      "hs":  64
+                                  },
+                        "actual":  121,
+                        "diff":  -17.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -13.5,
                                       "total":  136.5,
                                       "details":  "SC -13.5"
                                   },
-                        "clv":  null,
+                        "clv":  -2.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-06T19:48:32Z"
                     },
                     {
                         "id":  "E0115",
