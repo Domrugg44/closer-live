@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-06T21:41:46Z",
+    "updatedAt":  "2026-12-06T22:40:54Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -4630,19 +4630,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Under 156.5. Recent form: 7 of the teams\u0027 last 10 games went under 156.5. Season form: scoring averages project 152.9. Market: opened 157.5, now 156.5.",
                         "loggedAfterStart":  false,
                         "hash":  "5ee3b7df1fabe2be8b1ac49fce48beb392ba174b35c82002e1a6e838b07d230d",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "BTLR",
+                                      "as":  80,
+                                      "home":  "UNC",
+                                      "hs":  84
+                                  },
+                        "actual":  164,
+                        "diff":  -7.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -6.5,
                                       "total":  156.5,
                                       "details":  "UNC -6.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-06T22:40:54Z"
                     },
                     {
                         "id":  "E0114",
@@ -4907,19 +4912,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on CCSU +4.5. Recent form (last 5): projects CCSU by +11.2. Season form: projects CCSU by +0.2. Market: opened CCSU +5.5, now +4.5.",
                         "loggedAfterStart":  false,
                         "hash":  "a69e1dadec2f6f9c352a9382f5ab7674d0801b3cafaa155a6f0d41a7ae1a727e",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "BRWN",
+                                      "as":  65,
+                                      "home":  "CCSU",
+                                      "hs":  76
+                                  },
+                        "actual":  11,
+                        "diff":  15.5,
+                        "units":  0.88,
                         "close":  {
                                       "spread":  4.5,
                                       "total":  130.5,
                                       "details":  "BRWN -4.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-06T22:40:54Z"
                     },
                     {
                         "id":  "E0121",
