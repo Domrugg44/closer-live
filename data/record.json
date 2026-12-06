@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-06T04:57:35Z",
+    "updatedAt":  "2026-12-06T05:56:40Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -3738,19 +3738,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on UNT +4.5. Recent form (last 5): projects UNT by +1.8. Season form: projects UNT by +2.5 after UTSA\u0027s home edge. Market: opened UNT +7.5, now +4.5.",
                         "loggedAfterStart":  false,
                         "hash":  "cb79f2d2aca724a563a692ee6cf667f55196ee5a2c368aad527ee78e1228942d",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "UNT",
+                                      "as":  38,
+                                      "home":  "UTSA",
+                                      "hs":  39
+                                  },
+                        "actual":  -1,
+                        "diff":  3.5,
+                        "units":  0.95,
                         "close":  {
                                       "spread":  -4.0,
                                       "total":  58.5,
                                       "details":  "UTSA -4"
                                   },
-                        "clv":  null,
+                        "clv":  0.5,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-06T05:56:39Z"
                     },
                     {
                         "id":  "E0092",
@@ -4647,9 +4652,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -13.5,
+                                      "spread":  -14.5,
                                       "total":  138.5,
-                                      "details":  "SC -13.5"
+                                      "details":  "SC -14.5"
                                   },
                         "clv":  null,
                         "note":  null,
