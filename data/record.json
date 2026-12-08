@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-08T01:28:58Z",
+    "updatedAt":  "2026-12-08T02:23:46Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -5045,19 +5045,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 139.5. Recent form: 6 of the teams\u0027 last 10 games went over 139.5. Season form: scoring averages project 150.6. Market: opened 138.5, now 139.5.",
                         "loggedAfterStart":  false,
                         "hash":  "ff60ca22c3423693467c8d8c6c4986a08e8d06575250188e0eb3b4f326a35b65",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "HCU",
+                                      "as":  77,
+                                      "home":  "SELA",
+                                      "hs":  84
+                                  },
+                        "actual":  161,
+                        "diff":  21.5,
+                        "units":  0.95,
                         "close":  {
                                       "spread":  1.5,
                                       "total":  137.5,
                                       "details":  "HCU -1.5"
                                   },
-                        "clv":  null,
+                        "clv":  -2.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-08T02:23:44Z"
                     },
                     {
                         "id":  "E0124",
@@ -5232,7 +5237,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -15.5,
-                                      "total":  162.5,
+                                      "total":  163.5,
                                       "details":  "KSU -15.5"
                                   },
                         "clv":  null,
@@ -5266,7 +5271,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -19.5,
+                                      "total":  151.5,
+                                      "details":  "ASU -19.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -5298,7 +5307,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -18.5,
+                                      "total":  157.5,
+                                      "details":  "SMU -18.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -5330,7 +5343,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -2.5,
+                                      "total":  142.5,
+                                      "details":  "KC -2.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -5362,7 +5379,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -11.5,
+                                      "total":  155.5,
+                                      "details":  "DUKE -11.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -5394,7 +5415,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -5.5,
+                                      "total":  135.5,
+                                      "details":  "COLU -5.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -5426,7 +5451,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -5.5,
+                                      "total":  145.5,
+                                      "details":  "SDST -5.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
