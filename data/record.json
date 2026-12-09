@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-09T04:43:26Z",
+    "updatedAt":  "2026-12-09T06:06:28Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -5296,19 +5296,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on MER +19.5. Recent form (last 5): projects MER by +4.8. Season form: projects MER by -12.4 after ASU\u0027s home edge. Market: opened MER +20.5, now +19.5.",
                         "loggedAfterStart":  false,
                         "hash":  "0c590a3b40e69c5c3b92a0612e283f90807640a4e7b5e64fae8c706dd99e9446",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "MER",
+                                      "as":  63,
+                                      "home":  "ASU",
+                                      "hs":  88
+                                  },
+                        "actual":  -25,
+                        "diff":  -5.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -19.5,
                                       "total":  151.5,
                                       "details":  "ASU -19.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-09T06:06:26Z"
                     },
                     {
                         "id":  "E0130",
@@ -5414,19 +5419,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on UGA +11.5. Recent form (last 5): projects UGA by +0.8. Season form: projects UGA by -9.1. Market: opened UGA +12.5, now +11.5.",
                         "loggedAfterStart":  false,
                         "hash":  "c21d592482360326b5d8f6afc66d3797f4d6c11d39dd46ac3806170c22708d9c",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "UGA",
+                                      "as":  63,
+                                      "home":  "DUKE",
+                                      "hs":  74
+                                  },
+                        "actual":  -11,
+                        "diff":  0.5,
+                        "units":  0.92,
                         "close":  {
                                       "spread":  -12.5,
                                       "total":  154.5,
                                       "details":  "DUKE -12.5"
                                   },
-                        "clv":  null,
+                        "clv":  -1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-09T06:06:26Z"
                     },
                     {
                         "id":  "E0133",
@@ -5897,9 +5907,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -6.5,
+                                      "spread":  -5.5,
                                       "total":  164.5,
-                                      "details":  "WOF -6.5"
+                                      "details":  "WOF -5.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -5969,9 +5979,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -14.5,
+                                      "spread":  -13.5,
                                       "total":  135.5,
-                                      "details":  "UTAH -14.5"
+                                      "details":  "UTAH -13.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -6040,7 +6050,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  4.5,
+                                      "total":  145.5,
+                                      "details":  "UTM -4.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -6072,7 +6086,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -34.5,
+                                      "total":  148.5,
+                                      "details":  "GONZ -34.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -6104,7 +6122,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -8.5,
+                                      "total":  148.5,
+                                      "details":  "SFA -8.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
