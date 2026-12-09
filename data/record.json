@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-09T22:25:36Z",
+    "updatedAt":  "2026-12-09T23:05:31Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -5836,7 +5836,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  4.5,
-                                      "total":  148.5,
+                                      "total":  149.5,
                                       "details":  "KENT -4.5"
                                   },
                         "clv":  null,
@@ -5872,7 +5872,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -2.5,
-                                      "total":  143.5,
+                                      "total":  144.5,
                                       "details":  "MASS -2.5"
                                   },
                         "clv":  null,
@@ -6016,7 +6016,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  3.5,
-                                      "total":  143.5,
+                                      "total":  142.5,
                                       "details":  "MSU -3.5"
                                   },
                         "clv":  null,
@@ -6087,9 +6087,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -37.5,
+                                      "spread":  -36.5,
                                       "total":  150.5,
-                                      "details":  "GONZ -37.5"
+                                      "details":  "GONZ -36.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -6195,9 +6195,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  5.5,
+                                      "spread":  4.5,
                                       "total":  207.5,
-                                      "details":  "NY -5.5"
+                                      "details":  "NY -4.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -6261,19 +6261,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on DEN +6.5. Recent form (last 5): projects DEN by -4.8. Season form: projects DEN by -3.1. Market: opened DEN +7.5, now +6.5.",
                         "loggedAfterStart":  false,
                         "hash":  "e134ad1037d30ff3801dc3c7c5d944f1a1d1ff56bcb5a30ddfc29333ed52ea87",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "SHSU",
+                                      "as":  77,
+                                      "home":  "DEN",
+                                      "hs":  64
+                                  },
+                        "actual":  -13,
+                        "diff":  -6.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  7.5,
                                       "total":  147.5,
                                       "details":  "SHSU -7.5"
                                   },
-                        "clv":  null,
+                        "clv":  -1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-09T23:05:30Z"
                     },
                     {
                         "id":  "E0155",
@@ -6302,7 +6307,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -11.5,
+                                      "total":  146.5,
+                                      "details":  "RICE -11.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -6334,7 +6343,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -6.5,
+                                      "total":  163.5,
+                                      "details":  "APSU -6.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
