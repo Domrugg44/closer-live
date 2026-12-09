@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-09T02:38:09Z",
+    "updatedAt":  "2026-12-09T04:20:55Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -5255,19 +5255,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Under 162.5. Recent form: 6 of the teams\u0027 last 10 games went under 162.5. Season form: scoring averages project 158.4. Market: opened 163.5, now 162.5.",
                         "loggedAfterStart":  false,
                         "hash":  "2506ba38fc3856828fcb08945ecd2f5cd638b795f029a85986de233670e25e96",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "IUIN",
+                                      "as":  66,
+                                      "home":  "KSU",
+                                      "hs":  81
+                                  },
+                        "actual":  147,
+                        "diff":  15.5,
+                        "units":  0.95,
                         "close":  {
                                       "spread":  -15.5,
                                       "total":  165.5,
                                       "details":  "KSU -15.5"
                                   },
-                        "clv":  null,
+                        "clv":  -3.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-09T04:20:53Z"
                     },
                     {
                         "id":  "E0129",
@@ -5327,19 +5332,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on UTSA +19.5. Recent form (last 5): projects UTSA by -3. Season form: projects UTSA by -16.1 after SMU\u0027s home edge. Market: opened UTSA +20.5, now +19.5.",
                         "loggedAfterStart":  false,
                         "hash":  "7785410abaae56d946b0c9b2df91410a7c3f4d4f4b41306a3bf92fd1a3f6c453",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "UTSA",
+                                      "as":  46,
+                                      "home":  "SMU",
+                                      "hs":  103
+                                  },
+                        "actual":  -57,
+                        "diff":  -37.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -17.5,
                                       "total":  159.5,
                                       "details":  "SMU -17.5"
                                   },
-                        "clv":  null,
+                        "clv":  2.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-09T04:20:53Z"
                     },
                     {
                         "id":  "E0131",
@@ -5481,19 +5491,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 146.5. Recent form: 8 of the teams\u0027 last 10 games went over 146.5. Season form: scoring averages project 151.8. Market: opened 145.5, now 146.5.",
                         "loggedAfterStart":  false,
                         "hash":  "92185d0211ff6a87de2088e036ececaedd445557600b973bc59922be23a8a33e",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "MILW",
+                                      "as":  76,
+                                      "home":  "SDST",
+                                      "hs":  84
+                                  },
+                        "actual":  160,
+                        "diff":  13.5,
+                        "units":  0.95,
                         "close":  {
                                       "spread":  -5.5,
                                       "total":  147.5,
                                       "details":  "SDST -5.5"
                                   },
-                        "clv":  null,
+                        "clv":  1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-09T04:20:53Z"
                     },
                     {
                         "id":  "E0135",
@@ -5517,19 +5532,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on SDAK +3.5. Recent form (last 5): projects SDAK by +25.2. Season form: projects SDAK by +3.6 after MONT\u0027s home edge. Market: opened SDAK +4.5, now +3.5.",
                         "loggedAfterStart":  false,
                         "hash":  "be8099d4c8599c52faea3537ebc7bf2ec8c5918723de4389dadafacbeb1e4f0c",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "SDAK",
+                                      "as":  65,
+                                      "home":  "MONT",
+                                      "hs":  58
+                                  },
+                        "actual":  7,
+                        "diff":  10.5,
+                        "units":  0.94,
                         "close":  {
                                       "spread":  -5.5,
                                       "total":  140.5,
                                       "details":  "MONT -5.5"
                                   },
-                        "clv":  null,
+                        "clv":  -2.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-09T04:20:53Z"
                     },
                     {
                         "id":  "E0136",
@@ -5594,19 +5614,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 144.5. Recent form: 6 of the teams\u0027 last 10 games went over 144.5. Season form: scoring averages project 154.1. Market: opened 143.5, now 144.5.",
                         "loggedAfterStart":  false,
                         "hash":  "682f6b4b02a6797218e6461d5d0fb4ed521906f78cc25050c7cbc02c9746c838",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "NWST",
+                                      "as":  54,
+                                      "home":  "GCU",
+                                      "hs":  70
+                                  },
+                        "actual":  124,
+                        "diff":  -20.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -23.5,
                                       "total":  144.5,
                                       "details":  "GCU -23.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-09T04:20:54Z"
                     },
                     {
                         "id":  "E0138",
@@ -5753,19 +5778,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 133.5. Recent form: 6 of the teams\u0027 last 10 games went over 133.5. Season form: scoring averages project 138.6. Market: opened 132.5, now 133.5.",
                         "loggedAfterStart":  false,
                         "hash":  "e90a980fc1ec02890abd91d8d535bf3efe5ae6691ec5cf39454b4a5d3de9dd78",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "ME",
+                                      "as":  52,
+                                      "home":  "DEP",
+                                      "hs":  74
+                                  },
+                        "actual":  126,
+                        "diff":  -7.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -28.5,
                                       "total":  133.5,
                                       "details":  "DEP -28.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-09T04:20:54Z"
                     },
                     {
                         "id":  "E0142",
@@ -5796,7 +5826,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  4.5,
-                                      "total":  152.5,
+                                      "total":  151.5,
                                       "details":  "KENT -4.5"
                                   },
                         "clv":  null,
@@ -5867,9 +5897,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -4.5,
+                                      "spread":  -6.5,
                                       "total":  164.5,
-                                      "details":  "WOF -4.5"
+                                      "details":  "WOF -6.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -5976,7 +6006,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  4.5,
-                                      "total":  145.5,
+                                      "total":  146.5,
                                       "details":  "MSU -4.5"
                                   },
                         "clv":  null,
