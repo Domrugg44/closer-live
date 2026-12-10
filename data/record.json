@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-10T14:00:01Z",
+    "updatedAt":  "2026-12-10T15:19:12Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -6400,7 +6400,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -7.5,
-                                      "total":  166.5,
+                                      "total":  167.5,
                                       "details":  "APSU -7.5"
                                   },
                         "clv":  null,
@@ -6436,7 +6436,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -14.5,
-                                      "total":  140.5,
+                                      "total":  139.5,
                                       "details":  "ILST -14.5"
                                   },
                         "clv":  null,
@@ -6583,7 +6583,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -4.5,
+                                      "total":  213.5,
+                                      "details":  "PHI -4.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -6615,7 +6619,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -34.5,
+                                      "total":  132.5,
+                                      "details":  "VT -34.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -6647,7 +6655,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  2.5,
+                                      "total":  211.5,
+                                      "details":  "SA -2.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
