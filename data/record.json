@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-10T18:51:21Z",
+    "updatedAt":  "2026-12-10T20:22:45Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -6435,9 +6435,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -14.5,
+                                      "spread":  -13.5,
                                       "total":  139.5,
-                                      "details":  "ILST -14.5"
+                                      "details":  "ILST -13.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -6548,9 +6548,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  1.5,
-                                      "total":  162.5,
-                                      "details":  "LAM -1.5"
+                                      "spread":  2.5,
+                                      "total":  163.5,
+                                      "details":  "LAM -2.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -6585,7 +6585,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -4.5,
-                                      "total":  214.5,
+                                      "total":  213.5,
                                       "details":  "PHI -4.5"
                                   },
                         "clv":  null,
