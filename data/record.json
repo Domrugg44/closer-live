@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-11T00:35:44Z",
+    "updatedAt":  "2026-12-11T02:45:23Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -6239,19 +6239,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 207.5. Recent form: 9 of the teams\u0027 last 10 games went over 207.5. Season form: scoring averages project 214.6. Market: opened 206.5, now 207.5.",
                         "loggedAfterStart":  false,
                         "hash":  "b8c95f7a75b68b0cfbc313e427541b3315b90c3811eb3b67789de2e860a5e0ef",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "NY",
+                                      "as":  114,
+                                      "home":  "CHA",
+                                      "hs":  103
+                                  },
+                        "actual":  217,
+                        "diff":  9.5,
+                        "units":  0.92,
                         "close":  {
                                       "spread":  4.5,
                                       "total":  207.5,
                                       "details":  "NY -4.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-11T02:45:21Z"
                     },
                     {
                         "id":  "E0153",
@@ -6429,19 +6434,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on ILST -14.5. Recent form (last 5): projects ILST by +21.2. Season form: projects ILST by +23.1 after ILST\u0027s home edge. Market: opened ILST -12.5, now -14.5.",
                         "loggedAfterStart":  false,
                         "hash":  "86f3acaf92fa4369079805adf1d18ee7fb71f085b7176f742960d83c92f6c01d",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "LBSU",
+                                      "as":  54,
+                                      "home":  "ILST",
+                                      "hs":  78
+                                  },
+                        "actual":  24,
+                        "diff":  9.5,
+                        "units":  0.97,
                         "close":  {
                                       "spread":  -13.5,
                                       "total":  138.5,
                                       "details":  "ILST -13.5"
                                   },
-                        "clv":  null,
+                        "clv":  -1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-11T02:45:21Z"
                     },
                     {
                         "id":  "E0158",
@@ -6583,19 +6593,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on DET +4.5. Recent form (last 5): projects DET by +3.2. Season form: projects DET by +1.4 after PHI\u0027s home edge. Market: opened DET +5.5, now +4.5.",
                         "loggedAfterStart":  false,
                         "hash":  "511ce50802fb184ec48cfaeec606ad9564347d998124adb79b67480c83c48f64",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "DET",
+                                      "as":  110,
+                                      "home":  "PHI",
+                                      "hs":  93
+                                  },
+                        "actual":  17,
+                        "diff":  21.5,
+                        "units":  0.94,
                         "close":  {
                                       "spread":  -4.5,
                                       "total":  213.5,
                                       "details":  "PHI -4.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-11T02:45:22Z"
                     },
                     {
                         "id":  "E0162",
@@ -6619,19 +6634,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 133.5. Recent form: 6 of the teams\u0027 last 10 games went over 133.5. Season form: scoring averages project 141.8. Market: opened 132.5, now 133.5.",
                         "loggedAfterStart":  false,
                         "hash":  "ba031c81d7055ee8c09140301e2308e4c50d5a788babdcd8384f2124a4c0be4b",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "UMES",
+                                      "as":  51,
+                                      "home":  "VT",
+                                      "hs":  83
+                                  },
+                        "actual":  134,
+                        "diff":  0.5,
+                        "units":  0.92,
                         "close":  {
                                       "spread":  -33.5,
                                       "total":  132.5,
                                       "details":  "VT -33.5"
                                   },
-                        "clv":  null,
+                        "clv":  -1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-11T02:45:22Z"
                     },
                     {
                         "id":  "E0163",
