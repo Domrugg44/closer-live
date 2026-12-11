@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-11T02:45:23Z",
+    "updatedAt":  "2026-12-11T04:34:37Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -6362,19 +6362,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 146.5. Recent form: 8 of the teams\u0027 last 10 games went over 146.5. Season form: scoring averages project 153. Market: opened 145.5, now 146.5.",
                         "loggedAfterStart":  false,
                         "hash":  "1e05f51b645616b4355e1d17192c3d9d965b4e08eae7669faf01299c418c8149",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "NICH",
+                                      "as":  59,
+                                      "home":  "RICE",
+                                      "hs":  88
+                                  },
+                        "actual":  147,
+                        "diff":  0.5,
+                        "units":  0.94,
                         "close":  {
                                       "spread":  -12.5,
                                       "total":  146.5,
                                       "details":  "RICE -12.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-11T04:34:36Z"
                     },
                     {
                         "id":  "E0156",
@@ -6398,19 +6403,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Under 163.5. Recent form: 8 of the teams\u0027 last 10 games went under 163.5. Season form: scoring averages project 159.2. Market: opened 166.5, now 163.5.",
                         "loggedAfterStart":  false,
                         "hash":  "d595710c9640d0e572ff6e1bdf3cd13e946f5489be048b350645c6c36b807263",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "AF",
+                                      "as":  68,
+                                      "home":  "APSU",
+                                      "hs":  76
+                                  },
+                        "actual":  144,
+                        "diff":  19.5,
+                        "units":  0.95,
                         "close":  {
                                       "spread":  -7.5,
                                       "total":  168.5,
                                       "details":  "APSU -7.5"
                                   },
-                        "clv":  null,
+                        "clv":  -5.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-11T04:34:36Z"
                     },
                     {
                         "id":  "E0157",
@@ -6516,19 +6526,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 151.5. Recent form: 6 of the teams\u0027 last 10 games went over 151.5. Season form: scoring averages project 158.6. Market: opened 150.5, now 151.5.",
                         "loggedAfterStart":  false,
                         "hash":  "6155db1a58e153041408c9124fc213a611f540bf3a31152c132d112f252a7b38",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "UNCA",
+                                      "as":  75,
+                                      "home":  "STMN",
+                                      "hs":  82
+                                  },
+                        "actual":  157,
+                        "diff":  5.5,
+                        "units":  0.93,
                         "close":  {
                                       "spread":  -10.5,
                                       "total":  151.5,
                                       "details":  "STMN -10.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-11T04:34:36Z"
                     },
                     {
                         "id":  "E0160",
