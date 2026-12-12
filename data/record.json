@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-12T04:42:57Z",
+    "updatedAt":  "2026-12-12T05:22:51Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -6895,19 +6895,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on LAM +12.5. Recent form (last 5): projects LAM by -0.6. Season form: projects LAM by -1.5 after ORST\u0027s home edge. Market: opened LAM +13.5, now +12.5.",
                         "loggedAfterStart":  false,
                         "hash":  "c6a5f4690a79bdb88c4c5020f277a16fe3f8e296200da20af94b1cbae4d24b40",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "LAM",
+                                      "as":  90,
+                                      "home":  "ORST",
+                                      "hs":  117
+                                  },
+                        "actual":  -27,
+                        "diff":  -14.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -15.5,
                                       "total":  169.5,
                                       "details":  "ORST -15.5"
                                   },
-                        "clv":  null,
+                        "clv":  -3.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-12T05:22:49Z"
                     },
                     {
                         "id":  "E0169",
@@ -7061,7 +7066,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -7.5,
-                                      "total":  150.5,
+                                      "total":  151.5,
                                       "details":  "PROV -7.5"
                                   },
                         "clv":  null,
@@ -7312,9 +7317,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -14.5,
+                                      "spread":  -13.5,
                                       "total":  151.5,
-                                      "details":  "SJSU -14.5"
+                                      "details":  "SJSU -13.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -7455,7 +7460,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -13.5,
+                                      "total":  144.5,
+                                      "details":  "EIU -13.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -7487,7 +7496,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -5.5,
+                                      "total":  132.5,
+                                      "details":  "HAMP -5.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -7519,7 +7532,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  5.5,
+                                      "total":  235.5,
+                                      "details":  "DEN -5.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -7551,7 +7568,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -16.5,
+                                      "total":  151.5,
+                                      "details":  "CAL -16.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
