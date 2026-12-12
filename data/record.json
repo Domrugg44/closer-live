@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-12T07:47:53Z",
+    "updatedAt":  "2026-12-12T08:43:03Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -7066,7 +7066,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -7.5,
-                                      "total":  152.5,
+                                      "total":  151.5,
                                       "details":  "PROV -7.5"
                                   },
                         "clv":  null,
@@ -7425,9 +7425,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -3.5,
+                                      "spread":  -2.5,
                                       "total":  149.5,
-                                      "details":  "WMU -3.5"
+                                      "details":  "WMU -2.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -7497,9 +7497,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -5.5,
-                                      "total":  132.5,
-                                      "details":  "HAMP -5.5"
+                                      "spread":  -4.5,
+                                      "total":  133.5,
+                                      "details":  "HAMP -4.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -7534,7 +7534,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  5.5,
-                                      "total":  235.5,
+                                      "total":  236.5,
                                       "details":  "DEN -5.5"
                                   },
                         "clv":  null,
@@ -7604,7 +7604,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -2.5,
+                                      "total":  43.5,
+                                      "details":  "BAL -2.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -7636,7 +7640,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -10.0,
+                                      "total":  53.5,
+                                      "details":  "DET -10"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -7668,7 +7676,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -3.0,
+                                      "total":  35.5,
+                                      "details":  "CLE -3"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -7700,7 +7712,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  15.5,
+                                      "total":  40.5,
+                                      "details":  "CHI -15.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -7732,7 +7748,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  3.0,
+                                      "total":  45.5,
+                                      "details":  "HOU -3"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -7764,7 +7784,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  3.0,
+                                      "total":  42.5,
+                                      "details":  "DEN -3"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -7796,7 +7820,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -5.5,
+                                      "total":  45.5,
+                                      "details":  "CAR -5.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
