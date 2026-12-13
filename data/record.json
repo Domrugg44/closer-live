@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-13T22:59:40Z",
+    "updatedAt":  "2026-12-13T23:59:16Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -8069,19 +8069,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on ILST -12.5. Recent form (last 5): projects ILST by +19.2. Season form: projects ILST by +21.5 after ILST\u0027s home edge. Market: opened ILST -11.5, now -12.5.",
                         "loggedAfterStart":  false,
                         "hash":  "98bebb950f2c072e1426ab7e483f83e2b7f1099fa6f87dea2fe661bfa1d50de8",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "NDSU",
+                                      "as":  73,
+                                      "home":  "ILST",
+                                      "hs":  94
+                                  },
+                        "actual":  21,
+                        "diff":  8.5,
+                        "units":  0.96,
                         "close":  {
                                       "spread":  -14.5,
                                       "total":  147.5,
                                       "details":  "ILST -14.5"
                                   },
-                        "clv":  null,
+                        "clv":  2.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-13T23:59:15Z"
                     },
                     {
                         "id":  "E0198",
@@ -8105,19 +8110,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on TOR +4.5. Recent form (last 5): projects TOR by +1.4. Season form: projects TOR by -2.8 after OKC\u0027s home edge. Market: opened TOR +5.5, now +4.5.",
                         "loggedAfterStart":  false,
                         "hash":  "22fcee7c76731e565cfc31dfaf5332c714ee397d95bb2bf1c194dd22e715f38c",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "TOR",
+                                      "as":  110,
+                                      "home":  "OKC",
+                                      "hs":  116
+                                  },
+                        "actual":  -6,
+                        "diff":  -1.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -3.5,
                                       "total":  222.5,
                                       "details":  "OKC -3.5"
                                   },
-                        "clv":  null,
+                        "clv":  1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-13T23:59:15Z"
                     },
                     {
                         "id":  "E0199",
