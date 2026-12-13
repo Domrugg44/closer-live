@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-12T23:27:13Z",
+    "updatedAt":  "2026-12-13T00:34:39Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -7136,19 +7136,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 140.5. Recent form: 6 of the teams\u0027 last 10 games went over 140.5. Season form: scoring averages project 146.4. Market: opened 139.5, now 140.5.",
                         "loggedAfterStart":  false,
                         "hash":  "4df75abeb8a2a2a6ca1340b6b21569dabe9d403f3bbe8565e781385dfab14883",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "HALL",
+                                      "as":  67,
+                                      "home":  "RUTG",
+                                      "hs":  64
+                                  },
+                        "actual":  131,
+                        "diff":  -9.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -2.5,
                                       "total":  139.5,
                                       "details":  "RUTG -2.5"
                                   },
-                        "clv":  null,
+                        "clv":  -1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-13T00:34:37Z"
                     },
                     {
                         "id":  "E0175",
@@ -7213,19 +7218,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 134.5. Recent form: 7 of the teams\u0027 last 10 games went over 134.5. Season form: scoring averages project 146.5. Market: opened 133.5, now 134.5.",
                         "loggedAfterStart":  false,
                         "hash":  "183110c246613add378ecd79481c97d3c89fee91b205deaa53b58849321c13f8",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "ETSU",
+                                      "as":  72,
+                                      "home":  "JXST",
+                                      "hs":  75
+                                  },
+                        "actual":  147,
+                        "diff":  12.5,
+                        "units":  0.91,
                         "close":  {
                                       "spread":  1.5,
                                       "total":  135.5,
                                       "details":  "ETSU -1.5"
                                   },
-                        "clv":  null,
+                        "clv":  1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-13T00:34:38Z"
                     },
                     {
                         "id":  "E0177",
@@ -7681,9 +7691,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -10.0,
+                                      "spread":  -9.5,
                                       "total":  53.5,
-                                      "details":  "DET -10"
+                                      "details":  "DET -9.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -7826,7 +7836,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  3.0,
-                                      "total":  42.5,
+                                      "total":  43.5,
                                       "details":  "DEN -3"
                                   },
                         "clv":  null,
@@ -7969,9 +7979,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  7.5,
+                                      "spread":  8.5,
                                       "total":  145.5,
-                                      "details":  "UCLA -7.5"
+                                      "details":  "UCLA -8.5"
                                   },
                         "clv":  null,
                         "note":  null,
