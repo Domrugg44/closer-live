@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-13T22:22:03Z",
+    "updatedAt":  "2026-12-13T22:59:40Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -8182,19 +8182,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 140.5. Recent form: 6 of the teams\u0027 last 10 games went over 140.5. Season form: scoring averages project 145.1. Market: opened 139.5, now 140.5.",
                         "loggedAfterStart":  false,
                         "hash":  "8146de6ab62ce61c39deda8e012aad27b4ec5aee38de749da7b3b794d10fe686",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "ACU",
+                                      "as":  96,
+                                      "home":  "UTAH",
+                                      "hs":  100
+                                  },
+                        "actual":  196,
+                        "diff":  55.5,
+                        "units":  0.93,
                         "close":  {
                                       "spread":  -12.5,
                                       "total":  141.5,
                                       "details":  "UTAH -12.5"
                                   },
-                        "clv":  null,
+                        "clv":  1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-13T22:59:39Z"
                     },
                     {
                         "id":  "E0201",
@@ -8264,7 +8269,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -10.5,
+                                      "total":  129.5,
+                                      "details":  "UTM -10.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
