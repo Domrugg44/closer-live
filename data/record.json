@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-13T20:48:50Z",
+    "updatedAt":  "2026-12-13T21:56:39Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -7674,19 +7674,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on TB +2.5. Recent form (last 5): projects TB by +10. Season form: projects TB by +3.4 after BAL\u0027s home edge. Market: opened TB +6, now +2.5.",
                         "loggedAfterStart":  false,
                         "hash":  "c75cac05f0ede75410666ad45f9df6f846e1ab8a6fd138da341cbe31c87555db",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "TB",
+                                      "as":  33,
+                                      "home":  "BAL",
+                                      "hs":  32
+                                  },
+                        "actual":  1,
+                        "diff":  3.5,
+                        "units":  0.93,
                         "close":  {
                                       "spread":  -2.5,
                                       "total":  43.5,
                                       "details":  "BAL -2.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-13T21:56:36Z"
                     },
                     {
                         "id":  "E0188",
@@ -7710,19 +7715,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on DET -10. Recent form (last 5): projects DET by +20.8. Season form: projects DET by +16.1 after DET\u0027s home edge. Market: opened DET -7.5, now -10.",
                         "loggedAfterStart":  false,
                         "hash":  "bd510e67fa88a57565198e3b5bf08be9e471a6f9362ecbd80bd6350ea69c4707",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "TEN",
+                                      "as":  24,
+                                      "home":  "DET",
+                                      "hs":  31
+                                  },
+                        "actual":  7,
+                        "diff":  -3,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -9.5,
                                       "total":  53.5,
                                       "details":  "DET -9.5"
                                   },
-                        "clv":  null,
+                        "clv":  -0.5,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-13T21:56:36Z"
                     },
                     {
                         "id":  "E0189",
@@ -7746,19 +7756,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on CLE -3. Recent form (last 5): projects CLE by +14.4. Season form: projects CLE by +6.6 after CLE\u0027s home edge. Market: opened CLE -1.5, now -3.",
                         "loggedAfterStart":  false,
                         "hash":  "fa6127e9952d1baddc8eed1a054ea28936ed31b4db16820e2a4a6caea0b1fa0f",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "ATL",
+                                      "as":  13,
+                                      "home":  "CLE",
+                                      "hs":  27
+                                  },
+                        "actual":  14,
+                        "diff":  11,
+                        "units":  0.84,
                         "close":  {
                                       "spread":  -3.0,
                                       "total":  37.5,
                                       "details":  "CLE -3"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-13T21:56:36Z"
                     },
                     {
                         "id":  "E0190",
@@ -7782,19 +7797,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on CHI -15.5. Recent form (last 5): projects CHI by +24.2. Season form: projects CHI by +17 after MIA\u0027s home edge. Market: opened CHI -5.5, now -15.5.",
                         "loggedAfterStart":  false,
                         "hash":  "1e89f7a3144f0209c641ed340e0ef345104b70bd627d195853cf55fb1bded1c4",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "CHI",
+                                      "as":  29,
+                                      "home":  "MIA",
+                                      "hs":  23
+                                  },
+                        "actual":  6,
+                        "diff":  -9.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  16.5,
                                       "total":  39.5,
                                       "details":  "CHI -16.5"
                                   },
-                        "clv":  null,
+                        "clv":  1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-13T21:56:36Z"
                     },
                     {
                         "id":  "E0191",
@@ -7818,19 +7838,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on HOU -3. Recent form (last 5): projects HOU by +8.2. Season form: projects HOU by +3.4 after WSH\u0027s home edge. Market: opened HOU -2.5, now -3.",
                         "loggedAfterStart":  false,
                         "hash":  "5325b7c4102315bbedcac52a68fdcbeede1f855c486651ea275b2597a14a8483",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "HOU",
+                                      "as":  19,
+                                      "home":  "WSH",
+                                      "hs":  22
+                                  },
+                        "actual":  -3,
+                        "diff":  -6,
+                        "units":  -1,
                         "close":  {
                                       "spread":  3.0,
                                       "total":  45.5,
                                       "details":  "HOU -3"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-13T21:56:37Z"
                     },
                     {
                         "id":  "E0192",
@@ -7854,19 +7879,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 42.5. Recent form: 8 of the teams\u0027 last 10 games went over 42.5. Season form: scoring averages project 44.3. Market: opened 40.5, now 42.5.",
                         "loggedAfterStart":  false,
                         "hash":  "532e4a6fad4c8fe42dd16c4836e23105cc5c4035354aca4d53860e55caebd165",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "DEN",
+                                      "as":  24,
+                                      "home":  "NYJ",
+                                      "hs":  22
+                                  },
+                        "actual":  46,
+                        "diff":  3.5,
+                        "units":  0.86,
                         "close":  {
                                       "spread":  3.0,
                                       "total":  43.5,
                                       "details":  "DEN -3"
                                   },
-                        "clv":  null,
+                        "clv":  1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-13T21:56:37Z"
                     },
                     {
                         "id":  "E0193",
@@ -7890,19 +7920,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on CAR -5.5. Recent form (last 5): projects CAR by +7.6. Season form: projects CAR by +6.1 after CAR\u0027s home edge. Market: opened CAR -2.5, now -5.5.",
                         "loggedAfterStart":  false,
                         "hash":  "e2c33abf2d5051c6cc4b707a5e09a6690f497792208d224b502a6845a8cfbdaa",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "NO",
+                                      "as":  35,
+                                      "home":  "CAR",
+                                      "hs":  52
+                                  },
+                        "actual":  17,
+                        "diff":  11.5,
+                        "units":  0.93,
                         "close":  {
                                       "spread":  -5.5,
                                       "total":  45.5,
                                       "details":  "CAR -5.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-13T21:56:37Z"
                     },
                     {
                         "id":  "E0194",
@@ -8040,9 +8075,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -13.5,
+                                      "spread":  -14.5,
                                       "total":  147.5,
-                                      "details":  "ILST -13.5"
+                                      "details":  "ILST -14.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -8183,19 +8218,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Under 144.5. Recent form: 6 of the teams\u0027 last 10 games went under 144.5. Season form: scoring averages project 141.5. Market: opened 145.5, now 144.5.",
                         "loggedAfterStart":  false,
                         "hash":  "d8849c2a93c3b296add29ccfeb7e904c1e7a2be5b69ccd146ef8349c4aac6dcd",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "USC",
+                                      "as":  69,
+                                      "home":  "TTU",
+                                      "hs":  63
+                                  },
+                        "actual":  132,
+                        "diff":  12.5,
+                        "units":  0.92,
                         "close":  {
                                       "spread":  -6.5,
                                       "total":  144.5,
                                       "details":  "TTU -6.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-13T21:56:38Z"
                     }
                 ]
 }
