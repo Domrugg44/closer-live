@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-13T05:00:47Z",
+    "updatedAt":  "2026-12-13T06:59:18Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -7592,19 +7592,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on UTAH +5.5. Recent form (last 5): projects UTAH by +16.8. Season form: projects UTAH by -1.5 after UTAH\u0027s home edge. Market: opened UTAH +6.5, now +5.5.",
                         "loggedAfterStart":  false,
                         "hash":  "852854bbb78a1bd4fcd538a5ab97fa34985c9d9d670c6c44ba8fd47cb0c7ffbc",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "DEN",
+                                      "as":  137,
+                                      "home":  "UTAH",
+                                      "hs":  123
+                                  },
+                        "actual":  -14,
+                        "diff":  -8.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  5.5,
                                       "total":  236.5,
                                       "details":  "DEN -5.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-13T06:59:16Z"
                     },
                     {
                         "id":  "E0186",
@@ -7856,7 +7861,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  3.0,
-                                      "total":  42.5,
+                                      "total":  43.5,
                                       "details":  "DEN -3"
                                   },
                         "clv":  null,
@@ -8000,7 +8005,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  9.5,
-                                      "total":  144.5,
+                                      "total":  145.5,
                                       "details":  "UCLA -9.5"
                                   },
                         "clv":  null,
@@ -8036,7 +8041,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -12.5,
-                                      "total":  147.5,
+                                      "total":  148.5,
                                       "details":  "ILST -12.5"
                                   },
                         "clv":  null,
@@ -8142,7 +8147,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -12.5,
+                                      "total":  140.5,
+                                      "details":  "UTAH -12.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -8174,7 +8183,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -5.5,
+                                      "total":  144.5,
+                                      "details":  "TTU -5.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
