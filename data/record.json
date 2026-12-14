@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-14T05:41:06Z",
+    "updatedAt":  "2026-12-14T08:04:24Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -8296,7 +8296,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -9.5,
-                                      "total":  129.5,
+                                      "total":  130.5,
                                       "details":  "UTM -9.5"
                                   },
                         "clv":  null,
@@ -8439,9 +8439,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -7.5,
-                                      "total":  232.5,
-                                      "details":  "DAL -7.5"
+                                      "spread":  -6.5,
+                                      "total":  231.5,
+                                      "details":  "DAL -6.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -8475,9 +8475,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -22.5,
+                                      "spread":  -21.5,
                                       "total":  140.5,
-                                      "details":  "STAN -22.5"
+                                      "details":  "STAN -21.5"
                                   },
                         "clv":  null,
                         "note":  null,
