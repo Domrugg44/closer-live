@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-14T04:59:14Z",
+    "updatedAt":  "2026-12-14T05:41:06Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -8002,19 +8002,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on BUF -2.5. Recent form (last 5): projects BUF by +9.6. Season form: projects BUF by +6.9 after GB\u0027s home edge. Market: opened BUF +1.5, now -2.5.",
                         "loggedAfterStart":  false,
                         "hash":  "5394f147bffa37eb35226314334c1c184d72e6d8413a57da91cade3bfb217195",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "BUF",
+                                      "as":  40,
+                                      "home":  "GB",
+                                      "hs":  37
+                                  },
+                        "actual":  3,
+                        "diff":  0.5,
+                        "units":  0.88,
                         "close":  {
                                       "spread":  2.5,
                                       "total":  51.5,
                                       "details":  "BUF -2.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-14T05:41:05Z"
                     },
                     {
                         "id":  "E0196",
@@ -8433,7 +8438,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -7.5,
+                                      "total":  232.5,
+                                      "details":  "DAL -7.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -8465,7 +8474,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -22.5,
+                                      "total":  140.5,
+                                      "details":  "STAN -22.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
