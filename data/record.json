@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-15T04:49:30Z",
+    "updatedAt":  "2026-12-15T06:13:22Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -8371,19 +8371,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on ORST -1.5. Recent form (last 5): projects ORST by +6.2. Season form: projects ORST by +9.4 after ORST\u0027s home edge. Market: opened ORST +1.5, now -1.5.",
                         "loggedAfterStart":  false,
                         "hash":  "dfafccdbe595e8d052a44db34a074679ad160f79e3b25254bdd225276ddb16ae",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "ASU",
+                                      "as":  81,
+                                      "home":  "ORST",
+                                      "hs":  83
+                                  },
+                        "actual":  2,
+                        "diff":  0.5,
+                        "units":  0.93,
                         "close":  {
                                       "spread":  1.5,
                                       "total":  156.5,
                                       "details":  "ASU -1.5"
                                   },
-                        "clv":  null,
+                        "clv":  -3.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-15T06:13:20Z"
                     },
                     {
                         "id":  "E0205",
@@ -8489,19 +8494,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 140.5. Recent form: 6 of the teams\u0027 last 10 games went over 140.5. Season form: scoring averages project 145. Market: opened 139.5, now 140.5.",
                         "loggedAfterStart":  false,
                         "hash":  "6ce8c17d31516c31544372f27674c9485ef6eb46ff3089df342a944cfa824c51",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "UNCO",
+                                      "as":  80,
+                                      "home":  "STAN",
+                                      "hs":  92
+                                  },
+                        "actual":  172,
+                        "diff":  31.5,
+                        "units":  0.93,
                         "close":  {
                                       "spread":  -21.5,
                                       "total":  143.5,
                                       "details":  "STAN -21.5"
                                   },
-                        "clv":  null,
+                        "clv":  3.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-15T06:13:21Z"
                     },
                     {
                         "id":  "E0208",
@@ -8648,19 +8658,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on ATL +1.5. Recent form (last 5): projects ATL by +5.2. Season form: projects ATL by +3.7 after PHX\u0027s home edge. Market: opened ATL +2.5, now +1.5.",
                         "loggedAfterStart":  false,
                         "hash":  "e13e21fa5761a689695c82e7ae4211859189800cde138762362edfdff7bf263b",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "ATL",
+                                      "as":  106,
+                                      "home":  "PHX",
+                                      "hs":  124
+                                  },
+                        "actual":  -18,
+                        "diff":  -16.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -1.5,
                                       "total":  222.5,
                                       "details":  "PHX -1.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-15T06:13:21Z"
                     },
                     {
                         "id":  "E0212",
@@ -8731,9 +8746,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  1.5,
-                                      "total":  134.5,
-                                      "details":  "PAC -1.5"
+                                      "spread":  -1.5,
+                                      "total":  135.5,
+                                      "details":  "NMSU -1.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -8911,9 +8926,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -34.5,
+                                      "spread":  -33.5,
                                       "total":  170.5,
-                                      "details":  "BYU -34.5"
+                                      "details":  "BYU -33.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -8946,7 +8961,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -20.5,
+                                      "total":  143.5,
+                                      "details":  "OSU -20.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
