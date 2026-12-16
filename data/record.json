@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-16T03:53:28Z",
+    "updatedAt":  "2026-12-16T04:39:04Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -8740,19 +8740,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on PAC -1.5. Recent form (last 5): projects PAC by +5. Season form: projects PAC by +16.8 after NMSU\u0027s home edge. Market: opened PAC +1.5, now -1.5.",
                         "loggedAfterStart":  false,
                         "hash":  "3a5d52606c946a96d1d7f90dec6b0e7ddbea17c0e9fddff5a464b6f6373aef4b",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "PAC",
+                                      "as":  52,
+                                      "home":  "NMSU",
+                                      "hs":  55
+                                  },
+                        "actual":  -3,
+                        "diff":  -4.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -2.5,
                                       "total":  141.5,
                                       "details":  "NMSU -2.5"
                                   },
-                        "clv":  null,
+                        "clv":  -4.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-16T04:39:01Z"
                     },
                     {
                         "id":  "E0214",
@@ -8940,19 +8945,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Under 169.5. Recent form: 8 of the teams\u0027 last 10 games went under 169.5. Season form: scoring averages project 163.2. Market: opened 170.5, now 169.5.",
                         "loggedAfterStart":  false,
                         "hash":  "7a69e3068d4259c82d46b9e5be2786f919845f67857e36931549ee14d8def850",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "WEB",
+                                      "as":  57,
+                                      "home":  "BYU",
+                                      "hs":  106
+                                  },
+                        "actual":  163,
+                        "diff":  6.5,
+                        "units":  0.91,
                         "close":  {
                                       "spread":  -34.5,
                                       "total":  172.5,
                                       "details":  "BYU -34.5"
                                   },
-                        "clv":  null,
+                        "clv":  -3.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-16T04:39:01Z"
                     },
                     {
                         "id":  "E0219",
@@ -9058,19 +9068,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on SA -5.5. Recent form (last 5): projects SA by +21.8. Season form: projects SA by +10.7 after CLE\u0027s home edge. Market: opened SA -4.5, now -5.5.",
                         "loggedAfterStart":  false,
                         "hash":  "8511b77ade6ee191bdcb75a9f1b953bfa9a50c181da559a89c8af782f611bd2d",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "SA",
+                                      "as":  117,
+                                      "home":  "CLE",
+                                      "hs":  113
+                                  },
+                        "actual":  4,
+                        "diff":  -1.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  3.5,
                                       "total":  223.5,
                                       "details":  "SA -3.5"
                                   },
-                        "clv":  null,
+                        "clv":  -2.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-16T04:39:01Z"
                     },
                     {
                         "id":  "E0222",
@@ -9177,9 +9192,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -8.5,
+                                      "spread":  -7.5,
                                       "total":  148.5,
-                                      "details":  "JMU -8.5"
+                                      "details":  "JMU -7.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -9213,9 +9228,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  6.5,
-                                      "total":  176.5,
-                                      "details":  "ALA -6.5"
+                                      "spread":  7.5,
+                                      "total":  175.5,
+                                      "details":  "ALA -7.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -9357,9 +9372,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -16.5,
+                                      "spread":  -17.5,
                                       "total":  167.5,
-                                      "details":  "UCF -16.5"
+                                      "details":  "UCF -17.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -9394,7 +9409,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -2.5,
-                                      "total":  163.5,
+                                      "total":  166.5,
                                       "details":  "UNF -2.5"
                                   },
                         "clv":  null,
@@ -9464,7 +9479,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  4.5,
+                                      "total":  141.5,
+                                      "details":  "AKR -4.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -9496,7 +9515,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -10.5,
+                                      "total":  150.5,
+                                      "details":  "TEM -10.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -9528,7 +9551,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -11.5,
+                                      "total":  149.5,
+                                      "details":  "UTAH -11.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
