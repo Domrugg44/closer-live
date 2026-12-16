@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-16T10:42:38Z",
+    "updatedAt":  "2026-12-16T12:43:23Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -9228,9 +9228,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  7.5,
+                                      "spread":  6.5,
                                       "total":  176.5,
-                                      "details":  "ALA -7.5"
+                                      "details":  "ALA -6.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -9445,7 +9445,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  2.5,
-                                      "total":  134.5,
+                                      "total":  135.5,
                                       "details":  "LT -2.5"
                                   },
                         "clv":  null,
@@ -9552,9 +9552,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -11.5,
+                                      "spread":  -10.5,
                                       "total":  149.5,
-                                      "details":  "UTAH -11.5"
+                                      "details":  "UTAH -10.5"
                                   },
                         "clv":  null,
                         "note":  null,
