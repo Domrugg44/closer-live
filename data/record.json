@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-16T20:40:49Z",
+    "updatedAt":  "2026-12-16T21:31:45Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -9229,7 +9229,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  8.5,
-                                      "total":  178.5,
+                                      "total":  176.5,
                                       "details":  "ALA -8.5"
                                   },
                         "clv":  null,
@@ -9373,7 +9373,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -16.5,
-                                      "total":  167.5,
+                                      "total":  168.5,
                                       "details":  "UCF -16.5"
                                   },
                         "clv":  null,
@@ -9480,9 +9480,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  3.5,
-                                      "total":  142.5,
-                                      "details":  "AKR -3.5"
+                                      "spread":  4.5,
+                                      "total":  143.5,
+                                      "details":  "AKR -4.5"
                                   },
                         "clv":  null,
                         "note":  null,
