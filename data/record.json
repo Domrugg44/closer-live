@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-17T21:48:33Z",
+    "updatedAt":  "2026-12-17T22:28:01Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -9951,9 +9951,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -9.5,
+                                      "spread":  -8.5,
                                       "total":  143.5,
-                                      "details":  "HCU -9.5"
+                                      "details":  "HCU -8.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -9986,7 +9986,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -11.5,
+                                      "total":  143.5,
+                                      "details":  "STAN -11.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -10018,7 +10022,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  2.5,
+                                      "total":  130.5,
+                                      "details":  "BEL -2.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
