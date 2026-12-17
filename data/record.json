@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-17T03:50:52Z",
+    "updatedAt":  "2026-12-17T04:38:42Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -9596,19 +9596,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 149.5. Recent form: 6 of the teams\u0027 last 10 games went over 149.5. Season form: scoring averages project 153.3. Market: opened 148.5, now 149.5.",
                         "loggedAfterStart":  false,
                         "hash":  "035d3af3b274336e58701bd627f2f328b85526a809ba2c326c3fcef4008ff72b",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "PORT",
+                                      "as":  68,
+                                      "home":  "UTAH",
+                                      "hs":  75
+                                  },
+                        "actual":  143,
+                        "diff":  -6.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -11.5,
                                       "total":  151.5,
                                       "details":  "UTAH -11.5"
                                   },
-                        "clv":  null,
+                        "clv":  2.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-17T04:38:41Z"
                     },
                     {
                         "id":  "E0235",
@@ -9673,19 +9678,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on BOIS -16.5. Recent form (last 5): projects BOIS by +18.6. Season form: projects BOIS by +16.9 after BOIS\u0027s home edge. Market: opened BOIS -15.5, now -16.5.",
                         "loggedAfterStart":  false,
                         "hash":  "2d5743a0a63f3c5ccef46fef4266fbcda7e3ab6bd39d3cabc498bf0a7bcfe8f1",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "UVU",
+                                      "as":  53,
+                                      "home":  "BOIS",
+                                      "hs":  87
+                                  },
+                        "actual":  34,
+                        "diff":  17.5,
+                        "units":  0.89,
                         "close":  {
                                       "spread":  -16.5,
                                       "total":  162.5,
                                       "details":  "BOIS -16.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-17T04:38:41Z"
                     },
                     {
                         "id":  "E0237",
@@ -9863,7 +9873,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -1.5,
+                                      "total":  137.5,
+                                      "details":  "WAG -1.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -9895,7 +9909,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -5.5,
+                                      "total":  233.5,
+                                      "details":  "DEN -5.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
