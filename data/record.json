@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-17T01:08:28Z",
+    "updatedAt":  "2026-12-17T01:46:52Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -9330,19 +9330,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 147.5. Recent form: 6 of the teams\u0027 last 10 games went over 147.5. Season form: scoring averages project 154.9. Market: opened 146.5, now 147.5.",
                         "loggedAfterStart":  false,
                         "hash":  "0474a69e7cffdb5be3443bc2bdc5eb2fe39be5e843f6418ca5d249e43d64efe2",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "UTM",
+                                      "as":  67,
+                                      "home":  "PSU",
+                                      "hs":  85
+                                  },
+                        "actual":  152,
+                        "diff":  4.5,
+                        "units":  0.88,
                         "close":  {
                                       "spread":  -9.5,
                                       "total":  148.5,
                                       "details":  "PSU -9.5"
                                   },
-                        "clv":  null,
+                        "clv":  1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-17T01:46:49Z"
                     },
                     {
                         "id":  "E0229",
@@ -9474,19 +9479,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on AKR -4.5. Recent form (last 5): projects AKR by +7.4. Season form: projects AKR by +10.1 after BUF\u0027s home edge. Market: opened AKR -3.5, now -4.5.",
                         "loggedAfterStart":  false,
                         "hash":  "7a49c88b08f2a767591485b0d7412f035289ad4f787095ff042723963a8c539d",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "AKR",
+                                      "as":  85,
+                                      "home":  "BUF",
+                                      "hs":  73
+                                  },
+                        "actual":  12,
+                        "diff":  7.5,
+                        "units":  0.93,
                         "close":  {
                                       "spread":  4.5,
                                       "total":  143.5,
                                       "details":  "AKR -4.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-17T01:46:50Z"
                     },
                     {
                         "id":  "E0233",
@@ -9510,19 +9520,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 150.5. Recent form: 7 of the teams\u0027 last 10 games went over 150.5. Season form: scoring averages project 156.1. Market: opened 149.5, now 150.5.",
                         "loggedAfterStart":  false,
                         "hash":  "d24c496f74bd8eebaeac5c079ed148869d8e9ccf8b4c2ba9ac02dc0e3ae798a0",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "DART",
+                                      "as":  66,
+                                      "home":  "TEM",
+                                      "hs":  81
+                                  },
+                        "actual":  147,
+                        "diff":  -3.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -10.5,
                                       "total":  148.5,
                                       "details":  "TEM -10.5"
                                   },
-                        "clv":  null,
+                        "clv":  -2.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-17T01:46:50Z"
                     },
                     {
                         "id":  "E0234",
@@ -9767,7 +9782,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -9.5,
+                                      "total":  151.5,
+                                      "details":  "MUR -9.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
