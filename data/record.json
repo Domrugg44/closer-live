@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-18T19:38:10Z",
+    "updatedAt":  "2026-12-18T20:28:08Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -10234,7 +10234,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  29.5,
-                                      "total":  133.5,
+                                      "total":  132.5,
                                       "details":  "ISU -29.5"
                                   },
                         "clv":  null,
@@ -10450,7 +10450,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  1.5,
-                                      "total":  141.5,
+                                      "total":  142.5,
                                       "details":  "FDU -1.5"
                                   },
                         "clv":  null,
@@ -10521,9 +10521,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  3.5,
+                                      "spread":  4.5,
                                       "total":  213.5,
-                                      "details":  "ORL -3.5"
+                                      "details":  "ORL -4.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -10629,9 +10629,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -3.5,
-                                      "total":  142.5,
-                                      "details":  "MD -3.5"
+                                      "spread":  -4.5,
+                                      "total":  139.5,
+                                      "details":  "MD -4.5"
                                   },
                         "clv":  null,
                         "note":  null,
