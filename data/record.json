@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-18T01:47:29Z",
+    "updatedAt":  "2026-12-18T02:39:06Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -9801,19 +9801,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 135.5. Recent form: 8 of the teams\u0027 last 10 games went over 135.5. Season form: scoring averages project 145. Market: opened 134.5, now 135.5.",
                         "loggedAfterStart":  false,
                         "hash":  "be585921fe7b0de0f6c17c5d3eb7bd508876634f09b6884d1fdd0bc9b96f0eeb",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "COPP",
+                                      "as":  62,
+                                      "home":  "LIB",
+                                      "hs":  81
+                                  },
+                        "actual":  143,
+                        "diff":  7.5,
+                        "units":  0.92,
                         "close":  {
                                       "spread":  -20.5,
                                       "total":  135.5,
                                       "details":  "LIB -20.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-18T02:39:04Z"
                     },
                     {
                         "id":  "E0240",
@@ -9878,19 +9883,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on MAN +1.5. Recent form (last 5): projects MAN by +15.8. Season form: projects MAN by +1.3 after WAG\u0027s home edge. Market: opened MAN +2.5, now +1.5.",
                         "loggedAfterStart":  false,
                         "hash":  "a1fb6970e9baaa3794eec19d2f4b4d2bb33636d838271f629ff059d5d636b704",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "MAN",
+                                      "as":  81,
+                                      "home":  "WAG",
+                                      "hs":  71
+                                  },
+                        "actual":  10,
+                        "diff":  11.5,
+                        "units":  0.94,
                         "close":  {
                                       "spread":  -2.5,
                                       "total":  135.5,
                                       "details":  "WAG -2.5"
                                   },
-                        "clv":  null,
+                        "clv":  -1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-18T02:39:04Z"
                     },
                     {
                         "id":  "E0242",
@@ -10100,9 +10110,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -13.5,
+                                      "spread":  -14.5,
                                       "total":  156.5,
-                                      "details":  "KSU -13.5"
+                                      "details":  "KSU -14.5"
                                   },
                         "clv":  null,
                         "note":  null,
