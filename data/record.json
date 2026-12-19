@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-19T22:59:22Z",
+    "updatedAt":  "2026-12-19T23:27:28Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -10746,7 +10746,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -6.5,
-                                      "total":  158.5,
+                                      "total":  159.5,
                                       "details":  "ARIZ -6.5"
                                   },
                         "clv":  null,
@@ -10822,9 +10822,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  12.5,
+                                      "spread":  11.5,
                                       "total":  154.5,
-                                      "details":  "USU -12.5"
+                                      "details":  "USU -11.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -10929,19 +10929,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on ETSU -9.5. Recent form (last 5): projects ETSU by +27.8. Season form: projects ETSU by +13.4 after ETSU\u0027s home edge. Market: opened ETSU -8.5, now -9.5.",
                         "loggedAfterStart":  false,
                         "hash":  "d367da24f1586796e00b0636faf1fd35b01dbf77cf94b1f30e6a926cd3ae635f",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "UNCG",
+                                      "as":  67,
+                                      "home":  "ETSU",
+                                      "hs":  73
+                                  },
+                        "actual":  6,
+                        "diff":  -3.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -9.5,
                                       "total":  144.5,
                                       "details":  "ETSU -9.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-19T23:27:26Z"
                     },
                     {
                         "id":  "E0268",
@@ -11114,19 +11119,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 134.5. Recent form: 7 of the teams\u0027 last 10 games went over 134.5. Season form: scoring averages project 139.2. Market: opened 133.5, now 134.5.",
                         "loggedAfterStart":  false,
                         "hash":  "45c09bc5d7b757149d141a9b73e4edb3dc25e18a1371ed944288d916d426d04b",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "MRSH",
+                                      "as":  69,
+                                      "home":  "UL",
+                                      "hs":  75
+                                  },
+                        "actual":  144,
+                        "diff":  9.5,
+                        "units":  0.92,
                         "close":  {
                                       "spread":  2.5,
                                       "total":  132.5,
                                       "details":  "MRSH -2.5"
                                   },
-                        "clv":  null,
+                        "clv":  -2.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-19T23:27:27Z"
                     },
                     {
                         "id":  "E0273",
