@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-19T01:46:48Z",
+    "updatedAt":  "2026-12-19T02:36:56Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -10191,19 +10191,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on ECU -1.5. Recent form (last 5): projects ECU by +4.4. Season form: projects ECU by +8.2 after ECU\u0027s home edge. Market: opened ECU +1.5, now -1.5.",
                         "loggedAfterStart":  false,
                         "hash":  "0324cf0347e0b81ffa5cc372d82002fbf902f9249897ed1887ffed1393c178c1",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "CAM",
+                                      "as":  89,
+                                      "home":  "ECU",
+                                      "hs":  80
+                                  },
+                        "actual":  -9,
+                        "diff":  -10.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  1.5,
                                       "total":  148.5,
                                       "details":  "CAM -1.5"
                                   },
-                        "clv":  null,
+                        "clv":  -3.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-19T02:36:52Z"
                     },
                     {
                         "id":  "E0250",
@@ -10340,19 +10345,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 137.5. Recent form: 7 of the teams\u0027 last 10 games went over 137.5. Season form: scoring averages project 142.6. Market: opened 136.5, now 137.5.",
                         "loggedAfterStart":  false,
                         "hash":  "56a7bda56cc597e6867dab7081431ca4728d94c0291c46c9b1fea10449661c80",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "DRKE",
+                                      "as":  45,
+                                      "home":  "DAV",
+                                      "hs":  56
+                                  },
+                        "actual":  101,
+                        "diff":  -36.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -3.5,
                                       "total":  138.5,
                                       "details":  "DAV -3.5"
                                   },
-                        "clv":  null,
+                        "clv":  1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-19T02:36:52Z"
                     },
                     {
                         "id":  "E0254",
@@ -10376,19 +10386,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on TULN -15.5. Recent form (last 5): projects TULN by +39.6. Season form: projects TULN by +32.4 after TULN\u0027s home edge. Market: opened TULN -14.5, now -15.5.",
                         "loggedAfterStart":  false,
                         "hash":  "782f56382a689d66e82b161d51e878c28a1470cc8d8cfb760e6a269e61b25838",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "MVSU",
+                                      "as":  60,
+                                      "home":  "TULN",
+                                      "hs":  69
+                                  },
+                        "actual":  9,
+                        "diff":  -6.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -12.5,
                                       "total":  146.5,
                                       "details":  "TULN -12.5"
                                   },
-                        "clv":  null,
+                        "clv":  -3.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-19T02:36:53Z"
                     },
                     {
                         "id":  "E0255",
@@ -10448,19 +10463,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on FDU -3.5. Recent form (last 5): projects FDU by +20.2. Season form: projects FDU by +5.5 after L-MD\u0027s home edge. Market: opened FDU -2.5, now -3.5.",
                         "loggedAfterStart":  false,
                         "hash":  "44ce84e0946a60c4d63f2463bc2347f98d207b473eb84c947d58120ee4a5d3a8",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "FDU",
+                                      "as":  68,
+                                      "home":  "L-MD",
+                                      "hs":  60
+                                  },
+                        "actual":  8,
+                        "diff":  4.5,
+                        "units":  0.99,
                         "close":  {
                                       "spread":  1.5,
                                       "total":  143.5,
                                       "details":  "FDU -1.5"
                                   },
-                        "clv":  null,
+                        "clv":  -2.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-19T02:36:53Z"
                     },
                     {
                         "id":  "E0257",
@@ -10603,9 +10623,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -3.5,
+                                      "spread":  -3.0,
                                       "total":  56.5,
-                                      "details":  "BUF -3.5"
+                                      "details":  "BUF -3"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -10675,9 +10695,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -7.5,
+                                      "spread":  -6.5,
                                       "total":  159.5,
-                                      "details":  "ARIZ -7.5"
+                                      "details":  "ARIZ -6.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -10783,9 +10803,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -1.5,
+                                      "spread":  1.5,
                                       "total":  139.5,
-                                      "details":  "LIB -1.5"
+                                      "details":  "DAY -1.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -10892,7 +10912,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  1.5,
-                                      "total":  128.5,
+                                      "total":  129.5,
                                       "details":  "ODU -1.5"
                                   },
                         "clv":  null,
@@ -10999,9 +11019,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  1.5,
-                                      "total":  150.5,
-                                      "details":  "WRST -1.5"
+                                      "spread":  -1.5,
+                                      "total":  149.5,
+                                      "details":  "TEM -1.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -11035,9 +11055,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  3.5,
+                                      "spread":  2.5,
                                       "total":  134.5,
-                                      "details":  "MRSH -3.5"
+                                      "details":  "MRSH -2.5"
                                   },
                         "clv":  null,
                         "note":  null,
