@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-19T04:31:50Z",
+    "updatedAt":  "2026-12-19T05:28:44Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -10011,19 +10011,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 143.5. Recent form: 6 of the teams\u0027 last 10 games went over 143.5. Season form: scoring averages project 148.3. Market: opened 142.5, now 143.5.",
                         "loggedAfterStart":  false,
                         "hash":  "04ffa274550ac70435c6de092f33c4a165bc8bd37df7fe9c2af389bc3679068d",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "SJSU",
+                                      "as":  55,
+                                      "home":  "STAN",
+                                      "hs":  61
+                                  },
+                        "actual":  116,
+                        "diff":  -27.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -11.5,
                                       "total":  142.5,
                                       "details":  "STAN -11.5"
                                   },
-                        "clv":  null,
+                        "clv":  -1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-19T05:28:43Z"
                     },
                     {
                         "id":  "E0245",
@@ -10252,19 +10257,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 133.5. Recent form: 7 of the teams\u0027 last 10 games went over 133.5. Season form: scoring averages project 138.5. Market: opened 132.5, now 133.5.",
                         "loggedAfterStart":  false,
                         "hash":  "ebe3edd3b8ee9f6fc3697ecdf5d0dcf0e840743d134c10571128544c234c8710",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "MOST",
+                                      "as":  55,
+                                      "home":  "ISU",
+                                      "hs":  69
+                                  },
+                        "actual":  124,
+                        "diff":  -9.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  30.5,
                                       "total":  133.5,
                                       "details":  "ISU -30.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-19T05:28:43Z"
                     },
                     {
                         "id":  "E0251",
@@ -10767,7 +10777,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -9.5,
-                                      "total":  163.5,
+                                      "total":  164.5,
                                       "details":  "USF -9.5"
                                   },
                         "clv":  null,
@@ -10839,7 +10849,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  1.5,
-                                      "total":  139.5,
+                                      "total":  140.5,
                                       "details":  "DAY -1.5"
                                   },
                         "clv":  null,
@@ -10983,7 +10993,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -1.5,
-                                      "total":  139.5,
+                                      "total":  137.5,
                                       "details":  "TROY -1.5"
                                   },
                         "clv":  null,
@@ -11055,7 +11065,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -1.5,
-                                      "total":  150.5,
+                                      "total":  152.5,
                                       "details":  "TEM -1.5"
                                   },
                         "clv":  null,
