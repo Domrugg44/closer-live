@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-19T20:59:29Z",
+    "updatedAt":  "2026-12-19T21:29:35Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -10775,19 +10775,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Under 162.5. Recent form: 6 of the teams\u0027 last 10 games went under 162.5. Season form: scoring averages project 158.4. Market: opened 163.5, now 162.5.",
                         "loggedAfterStart":  false,
                         "hash":  "960ef4c69340680c3e736c620fd4304994c676a93bf10c52d017e8b53bdf1148",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "KENN",
+                                      "as":  90,
+                                      "home":  "USF",
+                                      "hs":  82
+                                  },
+                        "actual":  172,
+                        "diff":  -9.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -9.5,
                                       "total":  164.5,
                                       "details":  "USF -9.5"
                                   },
-                        "clv":  null,
+                        "clv":  -2.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-19T21:29:33Z"
                     },
                     {
                         "id":  "E0264",
@@ -11003,7 +11008,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -1.5,
-                                      "total":  137.5,
+                                      "total":  138.5,
                                       "details":  "TROY -1.5"
                                   },
                         "clv":  null,
@@ -11039,7 +11044,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -4.5,
-                                      "total":  155.5,
+                                      "total":  154.5,
                                       "details":  "SAM -4.5"
                                   },
                         "clv":  null,
@@ -11145,19 +11150,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on LAF +14.5. Recent form (last 5): projects LAF by +8.8. Season form: projects LAF by -4.2 after PSU\u0027s home edge. Market: opened LAF +16.5, now +14.5.",
                         "loggedAfterStart":  false,
                         "hash":  "19b76094ab5979d585871b5c255cad354bf64d88c5df71512daa55e9fb2985d0",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "LAF",
+                                      "as":  45,
+                                      "home":  "PSU",
+                                      "hs":  68
+                                  },
+                        "actual":  -23,
+                        "diff":  -8.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -14.5,
                                       "total":  152.5,
                                       "details":  "PSU -14.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-19T21:29:34Z"
                     },
                     {
                         "id":  "E0274",
