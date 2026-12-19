@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-19T02:36:56Z",
+    "updatedAt":  "2026-12-19T03:32:44Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -10047,19 +10047,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on BRAD +2.5. Recent form (last 5): projects BRAD by 0. Season form: projects BRAD by -1.7 after BRAD\u0027s home edge. Market: opened BRAD +3.5, now +2.5.",
                         "loggedAfterStart":  false,
                         "hash":  "ec06d882420751d2cc23742236dbe1c4cc794e8959c82b4d6a450f8b789c30c7",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "BEL",
+                                      "as":  75,
+                                      "home":  "BRAD",
+                                      "hs":  68
+                                  },
+                        "actual":  -7,
+                        "diff":  -4.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  1.5,
                                       "total":  131.5,
                                       "details":  "BEL -1.5"
                                   },
-                        "clv":  null,
+                        "clv":  1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-19T03:32:42Z"
                     },
                     {
                         "id":  "E0246",
@@ -10083,19 +10088,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on HPU +7.5. Recent form (last 5): projects HPU by +24.4. Season form: projects HPU by -1.8 after LSU\u0027s home edge. Market: opened HPU +9.5, now +7.5.",
                         "loggedAfterStart":  false,
                         "hash":  "ced45f72192542e8edbca003a9a1b5ad7f868862d92983eef31e9cc5ca702ab4",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "HPU",
+                                      "as":  74,
+                                      "home":  "LSU",
+                                      "hs":  113
+                                  },
+                        "actual":  -39,
+                        "diff":  -31.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -8.5,
                                       "total":  154.5,
                                       "details":  "LSU -8.5"
                                   },
-                        "clv":  null,
+                        "clv":  -1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-19T03:32:42Z"
                     },
                     {
                         "id":  "E0247",
@@ -10119,19 +10129,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on LR +13.5. Recent form (last 5): projects LR by +10. Season form: projects LR by -0.5 after KSU\u0027s home edge. Market: opened LR +14.5, now +13.5.",
                         "loggedAfterStart":  false,
                         "hash":  "3ae70ed365d9ad9c5491610aa674891a9079cae20f6a631c1cef8f92fb33f1bd",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "LR",
+                                      "as":  76,
+                                      "home":  "KSU",
+                                      "hs":  88
+                                  },
+                        "actual":  -12,
+                        "diff":  1.5,
+                        "units":  0.93,
                         "close":  {
                                       "spread":  -13.5,
                                       "total":  156.5,
                                       "details":  "KSU -13.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-19T03:32:42Z"
                     },
                     {
                         "id":  "E0248",
@@ -10545,19 +10560,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 216.5. Recent form: 7 of the teams\u0027 last 10 games went over 216.5. Season form: scoring averages project 223.4. Market: opened 215.5, now 216.5.",
                         "loggedAfterStart":  false,
                         "hash":  "0a646613081b57d10493eeef8eae539128723556b234dcc2553f3a17ba623328",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "ORL",
+                                      "as":  101,
+                                      "home":  "BKN",
+                                      "hs":  97
+                                  },
+                        "actual":  198,
+                        "diff":  -18.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  3.5,
                                       "total":  214.5,
                                       "details":  "ORL -3.5"
                                   },
-                        "clv":  null,
+                        "clv":  -2.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-19T03:32:43Z"
                     },
                     {
                         "id":  "E0259",
@@ -10695,9 +10715,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -6.5,
-                                      "total":  159.5,
-                                      "details":  "ARIZ -6.5"
+                                      "spread":  -7.5,
+                                      "total":  158.5,
+                                      "details":  "ARIZ -7.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -10912,7 +10932,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  1.5,
-                                      "total":  129.5,
+                                      "total":  130.5,
                                       "details":  "ODU -1.5"
                                   },
                         "clv":  null,
@@ -10984,7 +11004,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -4.5,
-                                      "total":  156.5,
+                                      "total":  157.5,
                                       "details":  "SAM -4.5"
                                   },
                         "clv":  null,
