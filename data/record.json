@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-20T18:08:58Z",
+    "updatedAt":  "2026-12-20T19:16:06Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -11493,19 +11493,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Under 164.5. Recent form: 7 of the teams\u0027 last 10 games went under 164.5. Season form: scoring averages project 154.8. Market: opened 165.5, now 164.5.",
                         "loggedAfterStart":  false,
                         "hash":  "5a450613742ffb59e24b29a8f7956af15d6e073f728025203e30c00712361ff5",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "SIE",
+                                      "as":  82,
+                                      "home":  "COLG",
+                                      "hs":  102
+                                  },
+                        "actual":  184,
+                        "diff":  -19.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  4.5,
                                       "total":  163.5,
                                       "details":  "SIE -4.5"
                                   },
-                        "clv":  null,
+                        "clv":  1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-20T19:16:00Z"
                     },
                     {
                         "id":  "E0282",
@@ -11565,19 +11570,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 126.5. Recent form: 9 of the teams\u0027 last 10 games went over 126.5. Season form: scoring averages project 132.9. Market: opened 125.5, now 126.5.",
                         "loggedAfterStart":  false,
                         "hash":  "4e25f8b5552d547ac9ad353c7cf44edfb42a8280e6c7b6a16cce5777bd9f68c0",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "NHVN",
+                                      "as":  46,
+                                      "home":  "BC",
+                                      "hs":  82
+                                  },
+                        "actual":  128,
+                        "diff":  1.5,
+                        "units":  0.91,
                         "close":  {
                                       "spread":  -25.5,
                                       "total":  128.5,
                                       "details":  "BC -25.5"
                                   },
-                        "clv":  null,
+                        "clv":  2.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-20T19:16:02Z"
                     },
                     {
                         "id":  "E0284",
@@ -11715,9 +11725,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -8.5,
+                                      "spread":  -9.5,
                                       "total":  214.5,
-                                      "details":  "BOS -8.5"
+                                      "details":  "BOS -9.5"
                                   },
                         "clv":  null,
                         "note":  null,
