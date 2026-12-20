@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-20T19:59:20Z",
+    "updatedAt":  "2026-12-20T20:52:04Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -11427,9 +11427,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -3.5,
+                                      "spread":  -4.5,
                                       "total":  51.5,
-                                      "details":  "LAR -3.5"
+                                      "details":  "LAR -4.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -11457,19 +11457,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on IDST +7.5. Recent form (last 5): projects IDST by +6.2. Season form: projects IDST by -3.6 after NDSU\u0027s home edge. Market: opened IDST +8.5, now +7.5.",
                         "loggedAfterStart":  false,
                         "hash":  "c5e501d8a5acd5b03457a7b47751dc106cbbf1d11722f10f8a4434b4e593d412",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "IDST",
+                                      "as":  68,
+                                      "home":  "NDSU",
+                                      "hs":  89
+                                  },
+                        "actual":  -21,
+                        "diff":  -13.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -7.5,
                                       "total":  154.5,
                                       "details":  "NDSU -7.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-20T20:52:03Z"
                     },
                     {
                         "id":  "E0281",
@@ -11534,19 +11539,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on OKST -14.5. Recent form (last 5): projects OKST by +22.6. Season form: projects OKST by +19.4. Market: opened OKST -13.5, now -14.5.",
                         "loggedAfterStart":  false,
                         "hash":  "d15e9e99959b57aa025dc4edf96535d8bdac4b0b475f1c58eee9629432aaa467",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "NU",
+                                      "as":  71,
+                                      "home":  "OKST",
+                                      "hs":  96
+                                  },
+                        "actual":  25,
+                        "diff":  10.5,
+                        "units":  0.86,
                         "close":  {
                                       "spread":  -16.5,
                                       "total":  149.5,
                                       "details":  "OKST -16.5"
                                   },
-                        "clv":  null,
+                        "clv":  2.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-20T20:52:03Z"
                     },
                     {
                         "id":  "E0283",
