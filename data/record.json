@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-19T23:53:48Z",
+    "updatedAt":  "2026-12-20T00:34:41Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -10823,7 +10823,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  11.5,
-                                      "total":  154.5,
+                                      "total":  153.5,
                                       "details":  "USU -11.5"
                                   },
                         "clv":  null,
@@ -10970,19 +10970,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 128.5. Recent form: 7 of the teams\u0027 last 10 games went over 128.5. Season form: scoring averages project 143.2. Market: opened 127.5, now 128.5.",
                         "loggedAfterStart":  false,
                         "hash":  "a6fe1c0afdd2c8072df24050796c360a4f7cd0b0256b59152f46f4dc117f2702",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "ODU",
+                                      "as":  84,
+                                      "home":  "USA",
+                                      "hs":  56
+                                  },
+                        "actual":  140,
+                        "diff":  11.5,
+                        "units":  0.88,
                         "close":  {
                                       "spread":  2.5,
                                       "total":  131.5,
                                       "details":  "ODU -2.5"
                                   },
-                        "clv":  null,
+                        "clv":  3.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-20T00:34:40Z"
                     },
                     {
                         "id":  "E0269",
@@ -11047,19 +11052,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 156.5. Recent form: 6 of the teams\u0027 last 10 games went over 156.5. Season form: scoring averages project 161.7. Market: opened 155.5, now 156.5.",
                         "loggedAfterStart":  false,
                         "hash":  "c816b5e9c5e7fce5081591d4487ad110ff25599a9dfaf9ec4ee9e8b9f715dfea",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "WOF",
+                                      "as":  74,
+                                      "home":  "SAM",
+                                      "hs":  72
+                                  },
+                        "actual":  146,
+                        "diff":  -10.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -4.5,
                                       "total":  154.5,
                                       "details":  "SAM -4.5"
                                   },
-                        "clv":  null,
+                        "clv":  -2.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-20T00:34:40Z"
                     },
                     {
                         "id":  "E0271",
