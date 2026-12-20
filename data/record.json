@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-20T01:41:29Z",
+    "updatedAt":  "2026-12-20T02:31:46Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -11490,7 +11490,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  2.5,
-                                      "total":  164.5,
+                                      "total":  161.5,
                                       "details":  "SIE -2.5"
                                   },
                         "clv":  null,
@@ -11525,9 +11525,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -14.5,
+                                      "spread":  -15.5,
                                       "total":  148.5,
-                                      "details":  "OKST -14.5"
+                                      "details":  "OKST -15.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -11561,9 +11561,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -25.5,
+                                      "spread":  -24.5,
                                       "total":  126.5,
-                                      "details":  "BC -25.5"
+                                      "details":  "BC -24.5"
                                   },
                         "clv":  null,
                         "note":  null,
