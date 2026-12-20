@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-20T03:50:30Z",
+    "updatedAt":  "2026-12-20T04:31:54Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -10826,19 +10826,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on TLSA +12.5. Recent form (last 5): projects TLSA by +15. Season form: projects TLSA by -8.8. Market: opened TLSA +13.5, now +12.5.",
                         "loggedAfterStart":  false,
                         "hash":  "6aa07ae3a5e4e6a572aef3c0191524fbae0bdbad6d4615b7f47b5312c479b503",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "USU",
+                                      "as":  80,
+                                      "home":  "TLSA",
+                                      "hs":  69
+                                  },
+                        "actual":  -11,
+                        "diff":  1.5,
+                        "units":  0.85,
                         "close":  {
                                       "spread":  11.5,
                                       "total":  153.5,
                                       "details":  "USU -11.5"
                                   },
-                        "clv":  null,
+                        "clv":  1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-20T04:31:52Z"
                     },
                     {
                         "id":  "E0265",
@@ -11561,9 +11566,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -24.5,
+                                      "spread":  -25.5,
                                       "total":  126.5,
-                                      "details":  "BC -24.5"
+                                      "details":  "BC -25.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -11632,7 +11637,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -10.5,
+                                      "total":  156.5,
+                                      "details":  "FIU -10.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -11664,7 +11673,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  7.5,
+                                      "total":  141.5,
+                                      "details":  "NEV -7.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -11696,7 +11709,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -6.5,
+                                      "total":  213.5,
+                                      "details":  "BOS -6.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -11728,7 +11745,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -30.5,
+                                      "total":  159.5,
+                                      "details":  "SLU -30.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
