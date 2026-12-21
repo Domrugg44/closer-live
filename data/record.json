@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-20T23:32:37Z",
+    "updatedAt":  "2026-12-21T01:03:32Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -11364,19 +11364,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Over 45.5. Recent form: 7 of the teams\u0027 last 10 games went over 45.5. Season form: scoring averages project 48.7. Market: opened 41.5, now 45.5.",
                         "loggedAfterStart":  false,
                         "hash":  "ad09bec0bea2f9d981be06d375c628346b7be2d8cb57b2e6c56397832ef9fcb0",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "DEN",
+                                      "as":  31,
+                                      "home":  "LV",
+                                      "hs":  30
+                                  },
+                        "actual":  61,
+                        "diff":  15.5,
+                        "units":  0.94,
                         "close":  {
                                       "spread":  6.5,
                                       "total":  44.5,
                                       "details":  "DEN -6.5"
                                   },
-                        "clv":  null,
+                        "clv":  -1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-21T01:03:31Z"
                     },
                     {
                         "id":  "E0278",
@@ -11400,19 +11405,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on NYJ -5.5. Recent form (last 5): projects NYJ by +9.6. Season form: projects NYJ by +5.7 after ARI\u0027s home edge. Market: opened NYJ -1.5, now -5.5.",
                         "loggedAfterStart":  false,
                         "hash":  "3b61d37a92b615e6f6f8c1704034e49ede959371208a4e6d710aeca7f7c38edf",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "NYJ",
+                                      "as":  35,
+                                      "home":  "ARI",
+                                      "hs":  14
+                                  },
+                        "actual":  21,
+                        "diff":  15.5,
+                        "units":  0.92,
                         "close":  {
                                       "spread":  4.5,
                                       "total":  43.5,
                                       "details":  "NYJ -4.5"
                                   },
-                        "clv":  null,
+                        "clv":  -1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-21T01:03:31Z"
                     },
                     {
                         "id":  "E0279",
@@ -11436,19 +11446,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on the Under 51.5. Recent form: 7 of the teams\u0027 last 10 games went under 51.5. Season form: scoring averages project 50.5. Market: opened 52.5, now 51.5.",
                         "loggedAfterStart":  false,
                         "hash":  "d3646000fca8eb0b8ebfca7a51e3bcf7c7d04eebeae777d34f322f0c3338bec0",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "DAL",
+                                      "as":  23,
+                                      "home":  "LAR",
+                                      "hs":  30
+                                  },
+                        "actual":  53,
+                        "diff":  -1.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -4.5,
                                       "total":  51.5,
                                       "details":  "LAR -4.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-21T01:03:31Z"
                     },
                     {
                         "id":  "E0280",
@@ -11755,9 +11770,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -9.5,
-                                      "total":  214.5,
-                                      "details":  "BOS -9.5"
+                                      "spread":  -8.5,
+                                      "total":  213.5,
+                                      "details":  "BOS -8.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -11905,7 +11920,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -35.5,
-                                      "total":  161.5,
+                                      "total":  162.5,
                                       "details":  "MICH -35.5"
                                   },
                         "clv":  null,
