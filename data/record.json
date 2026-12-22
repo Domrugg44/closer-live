@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-22T02:49:15Z",
+    "updatedAt":  "2026-12-22T09:53:41Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -12143,19 +12143,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on LIN +17.5. Recent form (last 5): projects LIN by +20.8. Season form: projects LIN by +9.4 after KSU\u0027s home edge. Market: opened LIN +18.5, now +17.5.",
                         "loggedAfterStart":  false,
                         "hash":  "2e02cfaaf857160ca989ec4348d7b9a3383d9f2456a70844f6f30b70dbe4c6b1",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "LIN",
+                                      "as":  62,
+                                      "home":  "KSU",
+                                      "hs":  89
+                                  },
+                        "actual":  -27,
+                        "diff":  -9.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -18.5,
                                       "total":  152.5,
                                       "details":  "KSU -18.5"
                                   },
-                        "clv":  null,
+                        "clv":  -1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-22T09:53:40Z"
                     },
                     {
                         "id":  "E0297",
@@ -12425,19 +12430,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on IND +9.5. Recent form (last 5): projects IND by +0.6. Season form: projects IND by -7.7 after LAL\u0027s home edge. Market: opened IND +10.5, now +9.5.",
                         "loggedAfterStart":  false,
                         "hash":  "f680a3e3b7b4c2238ebef9b4df3665992fb2ebaadfc8bdb0fa86528abd215942",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "IND",
+                                      "as":  108,
+                                      "home":  "LAL",
+                                      "hs":  109
+                                  },
+                        "actual":  -1,
+                        "diff":  8.5,
+                        "units":  0.94,
                         "close":  {
                                       "spread":  -10.5,
                                       "total":  232.5,
                                       "details":  "LAL -10.5"
                                   },
-                        "clv":  null,
+                        "clv":  -1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-22T09:53:40Z"
                     },
                     {
                         "id":  "E0304",
@@ -12504,7 +12514,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -8.5,
-                                      "total":  147.5,
+                                      "total":  146.5,
                                       "details":  "USD -8.5"
                                   },
                         "clv":  null,
@@ -12576,7 +12586,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -12.5,
-                                      "total":  179.5,
+                                      "total":  178.5,
                                       "details":  "TNTC -12.5"
                                   },
                         "clv":  null,
@@ -12611,9 +12621,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -15.5,
-                                      "total":  161.5,
-                                      "details":  "MEM -15.5"
+                                      "spread":  -16.5,
+                                      "total":  160.5,
+                                      "details":  "MEM -16.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -12647,9 +12657,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  7.5,
+                                      "spread":  6.5,
                                       "total":  144.5,
-                                      "details":  "UCSB -7.5"
+                                      "details":  "UCSB -6.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -12791,9 +12801,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -16.5,
+                                      "spread":  -15.5,
                                       "total":  148.5,
-                                      "details":  "UTAH -16.5"
+                                      "details":  "UTAH -15.5"
                                   },
                         "clv":  null,
                         "note":  null,
