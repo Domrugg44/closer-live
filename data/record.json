@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-22T10:12:13Z",
+    "updatedAt":  "2026-12-22T17:25:24Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -12477,9 +12477,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -10.5,
+                                      "spread":  -9.5,
                                       "total":  143.5,
-                                      "details":  "STAN -10.5"
+                                      "details":  "STAN -9.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -12513,9 +12513,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -8.5,
-                                      "total":  146.5,
-                                      "details":  "USD -8.5"
+                                      "spread":  -9.5,
+                                      "total":  143.5,
+                                      "details":  "USD -9.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -12549,9 +12549,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  4.5,
-                                      "total":  151.5,
-                                      "details":  "WSU -4.5"
+                                      "spread":  5.5,
+                                      "total":  150.5,
+                                      "details":  "WSU -5.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -12585,9 +12585,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -12.5,
+                                      "spread":  -13.5,
                                       "total":  178.5,
-                                      "details":  "TNTC -12.5"
+                                      "details":  "TNTC -13.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -12622,7 +12622,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -16.5,
-                                      "total":  160.5,
+                                      "total":  163.5,
                                       "details":  "MEM -16.5"
                                   },
                         "clv":  null,
@@ -12657,9 +12657,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  6.5,
+                                      "spread":  5.5,
                                       "total":  144.5,
-                                      "details":  "UCSB -6.5"
+                                      "details":  "UCSB -5.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -12693,9 +12693,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -3.5,
-                                      "total":  146.5,
-                                      "details":  "DRKE -3.5"
+                                      "spread":  -4.5,
+                                      "total":  147.5,
+                                      "details":  "DRKE -4.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -12729,9 +12729,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -18.5,
-                                      "total":  141.5,
-                                      "details":  "SMC -18.5"
+                                      "spread":  -17.5,
+                                      "total":  140.5,
+                                      "details":  "SMC -17.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -12802,7 +12802,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -15.5,
-                                      "total":  148.5,
+                                      "total":  147.5,
                                       "details":  "UTAH -15.5"
                                   },
                         "clv":  null,
@@ -12836,7 +12836,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -12.5,
+                                      "total":  153.5,
+                                      "details":  "RICE -12.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -12868,7 +12872,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -6.5,
+                                      "total":  138.5,
+                                      "details":  "DREX -6.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -12900,7 +12908,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -4.5,
+                                      "total":  159.5,
+                                      "details":  "M-OH -4.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -12932,7 +12944,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -5.5,
+                                      "total":  150.5,
+                                      "details":  "PENN -5.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
@@ -12964,7 +12980,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -10.5,
+                                      "total":  165.5,
+                                      "details":  "GT -10.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
