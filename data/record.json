@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-25T17:09:01Z",
+    "updatedAt":  "2026-12-25T22:04:21Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -13543,9 +13543,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -1.5,
-                                      "total":  219.5,
-                                      "details":  "LAL -1.5"
+                                      "spread":  -2.5,
+                                      "total":  218.5,
+                                      "details":  "LAL -2.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -13573,19 +13573,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on BOS -6.5. Recent form (last 5): projects BOS by +13.6. Season form: projects BOS by +9.4 after BOS\u0027s home edge. Market: opened BOS -5.5, now -6.5.",
                         "loggedAfterStart":  false,
                         "hash":  "a4e6c62396a86727552b837280b8430d76cd2369448cffc66e860d918421d0c2",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "MIA",
+                                      "as":  85,
+                                      "home":  "BOS",
+                                      "hs":  131
+                                  },
+                        "actual":  46,
+                        "diff":  39.5,
+                        "units":  0.89,
                         "close":  {
                                       "spread":  -6.5,
                                       "total":  226.5,
                                       "details":  "BOS -6.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-25T22:04:20Z"
                     },
                     {
                         "id":  "E0332",
@@ -13609,19 +13614,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on SA -4.5. Recent form (last 5): projects SA by +11.4. Season form: projects SA by +5.4 after NY\u0027s home edge. Market: opened SA +1.5, now -4.5.",
                         "loggedAfterStart":  false,
                         "hash":  "9642c41a0f534f16ac0ce34c80411a9c12226f760c60623b73d65276352b5d78",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "SA",
+                                      "as":  93,
+                                      "home":  "NY",
+                                      "hs":  91
+                                  },
+                        "actual":  2,
+                        "diff":  -2.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  4.5,
                                       "total":  211.5,
                                       "details":  "SA -4.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-25T22:04:20Z"
                     },
                     {
                         "id":  "E0333",
@@ -13645,19 +13655,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on CHI -3.5. Recent form (last 5): projects CHI by +6.4. Season form: projects CHI by +6.1 after CHI\u0027s home edge. Market: opened CHI -1.5, now -3.5.",
                         "loggedAfterStart":  false,
                         "hash":  "d4d1058ca1ac35de714a52835a8940b679b4c19c221c319fc85e104c7bb3f49d",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "GB",
+                                      "as":  19,
+                                      "home":  "CHI",
+                                      "hs":  21
+                                  },
+                        "actual":  2,
+                        "diff":  -1.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -3.5,
                                       "total":  47.5,
                                       "details":  "CHI -3.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-25T22:04:20Z"
                     },
                     {
                         "id":  "E0334",
@@ -13687,9 +13702,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -3.5,
+                                      "spread":  -4.5,
                                       "total":  38.5,
-                                      "details":  "SEA -3.5"
+                                      "details":  "SEA -4.5"
                                   },
                         "clv":  null,
                         "note":  null,
