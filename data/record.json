@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-25T22:04:21Z",
+    "updatedAt":  "2026-12-26T02:31:08Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -13537,19 +13537,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on LAL -3.5. Recent form (last 5): projects LAL by +18. Season form: projects LAL by +8.8 after LAL\u0027s home edge. Market: opened LAL -1.5, now -3.5.",
                         "loggedAfterStart":  false,
                         "hash":  "d937be2dd841ba04589621b28261cccf7b333121566850c6c14b4ec58c8deda0",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "PHI",
+                                      "as":  126,
+                                      "home":  "LAL",
+                                      "hs":  104
+                                  },
+                        "actual":  -22,
+                        "diff":  -25.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -2.5,
                                       "total":  218.5,
                                       "details":  "LAL -2.5"
                                   },
-                        "clv":  null,
+                        "clv":  -1.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-26T02:31:07Z"
                     },
                     {
                         "id":  "E0331",
