@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-28T01:04:59Z",
+    "updatedAt":  "2026-12-28T01:29:20Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -13783,19 +13783,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on CLE +3. Recent form (last 5): projects CLE by +6.4. Season form: projects CLE by +1.6 after BAL\u0027s home edge. Market: opened CLE +9.5, now +3.",
                         "loggedAfterStart":  false,
                         "hash":  "361dc3719871caea94a5a5f5d60a31fb306079a6d91063decf4f06682f89a5b0",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "P",
+                        "final":  {
+                                      "away":  "CLE",
+                                      "as":  20,
+                                      "home":  "BAL",
+                                      "hs":  23
+                                  },
+                        "actual":  -3,
+                        "diff":  0,
+                        "units":  0,
                         "close":  {
                                       "spread":  -3.0,
                                       "total":  42.5,
                                       "details":  "BAL -3"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-28T01:29:18Z"
                     },
                     {
                         "id":  "E0337",
@@ -13984,9 +13989,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -7.5,
+                                      "spread":  -6.5,
                                       "total":  143.5,
-                                      "details":  "TAR -7.5"
+                                      "details":  "TAR -6.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -14020,9 +14025,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -13.5,
+                                      "spread":  -12.5,
                                       "total":  144.5,
-                                      "details":  "ODU -13.5"
+                                      "details":  "ODU -12.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -14056,9 +14061,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -2.5,
-                                      "total":  222.5,
-                                      "details":  "LAL -2.5"
+                                      "spread":  -1.5,
+                                      "total":  223.5,
+                                      "details":  "LAL -1.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -14086,19 +14091,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on ORL -8.5. Recent form (last 5): projects ORL by +15.8. Season form: projects ORL by +13.4 after ORL\u0027s home edge. Market: opened ORL -7.5, now -8.5.",
                         "loggedAfterStart":  false,
                         "hash":  "e5d89be87092d55b006ced45012a6b168bc1d03f0fef5da057b9b3939fc9de8e",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "W",
+                        "final":  {
+                                      "away":  "MIL",
+                                      "as":  92,
+                                      "home":  "ORL",
+                                      "hs":  113
+                                  },
+                        "actual":  21,
+                        "diff":  12.5,
+                        "units":  0.93,
                         "close":  {
                                       "spread":  -8.5,
                                       "total":  221.5,
                                       "details":  "ORL -8.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-28T01:29:19Z"
                     },
                     {
                         "id":  "E0345",
@@ -14158,19 +14168,24 @@
                         "why":  "Closer Engine (experimental): 3 of 3 signals on WSH +10.5. Recent form (last 5): projects WSH by -5.8. Season form: projects WSH by -6.1 after CLE\u0027s home edge. Market: opened WSH +11.5, now +10.5.",
                         "loggedAfterStart":  false,
                         "hash":  "56e41a3d3bea12723a95f6dfccc0553f07f616cbf722be8c01cc6083216e60fe",
-                        "status":  "pending",
-                        "final":  null,
-                        "actual":  null,
-                        "diff":  null,
-                        "units":  null,
+                        "status":  "L",
+                        "final":  {
+                                      "away":  "WSH",
+                                      "as":  104,
+                                      "home":  "CLE",
+                                      "hs":  123
+                                  },
+                        "actual":  -19,
+                        "diff":  -8.5,
+                        "units":  -1,
                         "close":  {
                                       "spread":  -10.5,
                                       "total":  227.5,
                                       "details":  "CLE -10.5"
                                   },
-                        "clv":  null,
+                        "clv":  0.0,
                         "note":  null,
-                        "gradedAt":  null
+                        "gradedAt":  "2026-12-28T01:29:19Z"
                     },
                     {
                         "id":  "E0347",
@@ -14235,7 +14250,11 @@
                         "actual":  null,
                         "diff":  null,
                         "units":  null,
-                        "close":  null,
+                        "close":  {
+                                      "spread":  -14.5,
+                                      "total":  156.5,
+                                      "details":  "CARK -14.5"
+                                  },
                         "clv":  null,
                         "note":  null,
                         "gradedAt":  null
