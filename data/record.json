@@ -1,6 +1,6 @@
 {
     "schema":  2,
-    "updatedAt":  "2026-12-30T07:00:05Z",
+    "updatedAt":  "2026-12-30T14:59:04Z",
     "about":  {
                   "purpose":  "Append-only log of every Closer prediction. Locked fields never change after logging; only result fields are filled in when the game ends.",
                   "integrity":  "Each entry\u0027s hash covers its locked fields plus the previous entry\u0027s hash (SHA-256 chain). tools/verify-log.ps1 and the website both recompute it; GitHub runs the check on every change.",
@@ -15051,7 +15051,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  1.5,
-                                      "total":  144.5,
+                                      "total":  146.5,
                                       "details":  "NIU -1.5"
                                   },
                         "clv":  null,
@@ -15087,7 +15087,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -5.5,
-                                      "total":  129.5,
+                                      "total":  130.5,
                                       "details":  "DEP -5.5"
                                   },
                         "clv":  null,
@@ -15122,9 +15122,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  7.5,
-                                      "total":  153.5,
-                                      "details":  "FUR -7.5"
+                                      "spread":  6.5,
+                                      "total":  154.5,
+                                      "details":  "FUR -6.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -15159,7 +15159,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -2.5,
-                                      "total":  159.5,
+                                      "total":  160.5,
                                       "details":  "NKU -2.5"
                                   },
                         "clv":  null,
@@ -15194,9 +15194,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  2.5,
+                                      "spread":  1.5,
                                       "total":  142.5,
-                                      "details":  "AMER -2.5"
+                                      "details":  "AMER -1.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -15231,7 +15231,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  -2.5,
-                                      "total":  148.5,
+                                      "total":  149.5,
                                       "details":  "WCU -2.5"
                                   },
                         "clv":  null,
@@ -15266,9 +15266,9 @@
                         "diff":  null,
                         "units":  null,
                         "close":  {
-                                      "spread":  -18.5,
+                                      "spread":  -17.5,
                                       "total":  158.5,
-                                      "details":  "MEM -18.5"
+                                      "details":  "MEM -17.5"
                                   },
                         "clv":  null,
                         "note":  null,
@@ -15303,7 +15303,7 @@
                         "units":  null,
                         "close":  {
                                       "spread":  3.5,
-                                      "total":  136.5,
+                                      "total":  137.5,
                                       "details":  "DAV -3.5"
                                   },
                         "clv":  null,
